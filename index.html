@@ -1,0 +1,2710 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>이슬샘 문제 해설집 (K반 공수1 정규수업)</title>
+<meta name="claude:search" content="문제 번호를 누르면 미리 만들어 둔 수학 풀이를 보여주는 해설 페이지. 이차방정식과 이차함수 단원이며 힌트 보기와 그래프가 있다.">
+<meta property="og:type" content="website"><meta property="og:title" content="이차방정식과 이차함수 (K반 공수1 정규수업)"><meta property="og:description" content="이슬샘 수업 친구들의 과제를 돕는 해설집이에요. 충분히 고민한 뒤 막힐 때만 열어 보세요!">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"y = ax² + bx + c";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:.5px solid}.syn td.ul{border-bottom:.5px solid}.syn td.rm{border-left:.5px solid;border-bottom:.5px solid}.syn td{border-color:rgba(39,71,201,.7)}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}.syn td{border-color:rgba(157,178,255,.7)}}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+.em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
+.vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(K반 공수1 정규수업)</div><span class="chip">이차방정식과 이차함수</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들의 과제를 돕기 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<p class="guide">★ 표시 문제는 전체 해설에 <b>영상 풀이</b>가 있어요.</p>
+<div id="cv" style="margin-top:10px"></div>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+const Q={
+339:{h:r`$ax=b$ 꼴로 정리한 뒤, $x$의 계수가 $0$이 되는 경우를 봐요.`,
+p:r`$(a^2-4)x+a=2$
+해가 무수히 많을 때 $a=m$, 해가 없을 때 $a=n$
+구하는 것: $m-n$`,
+d:r`① $ax=b$ 꼴로 정리 ② 계수가 $0$인 $a$ 찾기 ③ 우변 확인`,
+s:r`$$(a^2-4)x=2-a$$
+$$(a-2)(a+2)x=-(a-2)$$
+(i) $a=2$ 일 때 $0\cdot x=0$
+→ 해가 무수히 많으므로 $m=2$
+(ii) $a=-2$ 일 때 $0\cdot x=4$
+→ 해가 없으므로 $n=-2$
+$$\therefore\ m-n=4$$`,
+k:r`$0\cdot x=0$ 은 해가 무수히 많고, $0\cdot x=$ ($0$이 아닌 수) 는 해가 없다.`,a:r`$4$`},
+340:{h:r`괄호를 풀고 $x$끼리 모아 $ax=b$ 꼴로 만들어요.`,
+p:r`$4k(x-1)=x+2$ 의 해가 없다
+구하는 것: $k$`,
+d:r`① $ax=b$ 꼴로 정리 ② 해가 없을 조건`,
+s:r`$$4kx-4k=x+2$$
+$$(4k-1)x=4k+2$$
+해가 없으려면 $0\cdot x=$ ($0$이 아닌 수) 꼴이어야 하므로
+$$4k-1=0,\quad 4k+2\ne0$$
+$$\therefore\ k=\dfrac14$$`,
+k:r`해가 없다 → $x$의 계수는 $0$, 상수항은 $0$이 아니다.`,a:r`$\dfrac14$`},
+341:{h:r`절댓값 안이 $0$이 되는 값을 기준으로 범위를 나눠요.`,
+p:r`(1) $|x-2|=5$
+(2) $|x-4|=x+2$
+(3) $|x+1|+|x|=2$
+(4) $|x-1|=|3x|$`,
+d:r`(1) ① $|A|=k$ 이면 $A=\pm k$
+(2) ① 범위 나누기 ② 범위 확인
+(3) ① $x=-1,\ 0$ 기준으로 세 범위
+(4) ① $|A|=|B|$ 이면 $A=\pm B$`,
+s:r`(1) $x-2=\pm5$
+$$\therefore\ x=7\ \text{또는}\ x=-3$$
+(2) (i) $x\ge4$ 일 때 $x-4=x+2$
+→ 해가 없다.
+(ii) $x<4$ 일 때 $-x+4=x+2$
+$$\therefore\ x=1$$
+(3) (i) $x<-1$ 일 때 $-2x-1=2$ → $x=-\dfrac32$
+(ii) $-1\le x<0$ 일 때 $1=2$ → 해가 없다.
+(iii) $x\ge0$ 일 때 $2x+1=2$ → $x=\dfrac12$
+$$\therefore\ x=-\dfrac32\ \text{또는}\ x=\dfrac12$$
+(4) $x-1=\pm3x$
+$$x-1=3x\ \Rightarrow\ x=-\dfrac12$$
+$$x-1=-3x\ \Rightarrow\ x=\dfrac14$$`,
+c:r`범위를 나눠 구한 $x$는 그 범위 안에 있는지 꼭 확인해요.`,
+k:r`절댓값 안이 $0$이 되는 값이 범위의 경계`,a:r`(1) $x=-3$ 또는 $x=7$ (2) $x=1$ (3) $x=-\dfrac32$ 또는 $x=\dfrac12$ (4) $x=-\dfrac12$ 또는 $x=\dfrac14$`},
+342:{h:r`$x=-1$ 과 $x=3$ 을 경계로 세 범위로 나눠요.`,
+p:r`$|2x-6|+|x+1|=2x+1$
+구하는 것: 해`,
+d:r`① 경계 $x=-1,\ 3$ ② 범위마다 절댓값 풀기 ③ 범위 확인`,
+s:r`(i) $x<-1$ 일 때
+$$-(2x-6)-(x+1)=2x+1$$
+$$x=\dfrac45$$
+범위에 맞지 않는다.
+(ii) $-1\le x<3$ 일 때
+$$-(2x-6)+(x+1)=2x+1$$
+$$x=2$$
+(iii) $x\ge3$ 일 때
+$$(2x-6)+(x+1)=2x+1$$
+$$x=6$$
+$$\therefore\ x=2\ \text{또는}\ x=6$$`,
+c:r`$x=\dfrac45$ 는 $x<-1$ 이 아니므로 버려요.`,
+k:r`절댓값이 $2$개면 경계도 $2$개, 범위는 $3$개`,a:r`$x=2$ 또는 $x=6$`},
+343:{h:r`두 절댓값 안이 각각 $0$이 되는 값이 경계예요.`,
+p:r`(1) $|x-1|+|x-5|=x$
+(2) $|x+3|-2|x-3|=-1$`,
+d:r`① 경계값 찾기 ② 세 범위로 풀기 ③ 범위 확인`,
+s:r`(1) (i) $x<1$ 일 때 $-2x+6=x$
+$x=2$ 는 범위 밖
+(ii) $1\le x<5$ 일 때 $4=x$
+(iii) $x\ge5$ 일 때 $2x-6=x$ → $x=6$
+$$\therefore\ x=4\ \text{또는}\ x=6$$
+(2) (i) $x<-3$ 일 때 $x-9=-1$
+$x=8$ 은 범위 밖
+(ii) $-3\le x<3$ 일 때 $3x-3=-1$ → $x=\dfrac23$
+(iii) $x\ge3$ 일 때 $-x+9=-1$ → $x=10$
+$$\therefore\ x=\dfrac23\ \text{또는}\ x=10$$`,
+c:r`범위 밖에서 나온 값은 해가 아니에요.`,
+k:r`범위 → 절댓값 풀기 → 범위 확인`,a:r`(1) $x=4$ 또는 $x=6$ (2) $x=\dfrac23$ 또는 $x=10$`},
+344:{h:r`(1)은 $x^2=|x|^2$ 을 이용해요. (2)는 $x=\dfrac23$ 을 기준으로 나눠요.`,
+p:r`(1) $x^2+2|x|-3=0$
+(2) $x^2+|3x-2|-2=0$`,
+d:r`(1) ① $|x|=t$ 로 치환 ② $t\ge0$ 확인
+(2) ① 범위 나누기 ② 인수분해 ③ 범위 확인`,
+s:r`(1) $|x|=t\ (t\ge0)$ 로 놓으면
+$$t^2+2t-3=0$$
+$$(t+3)(t-1)=0$$
+$t\ge0$ 이므로 $t=1$
+$$\therefore\ x=\pm1$$
+(2) (i) $x\ge\dfrac23$ 일 때
+$$x^2+3x-4=0\ \Rightarrow\ (x+4)(x-1)=0$$
+범위에 맞는 것은 $x=1$
+(ii) $x<\dfrac23$ 일 때
+$$x^2-3x=0\ \Rightarrow\ x(x-3)=0$$
+범위에 맞는 것은 $x=0$
+$$\therefore\ x=0\ \text{또는}\ x=1$$`,
+c:r`$|x|=t$ 로 놓으면 $t\ge0$ 이라서 $t=-3$ 은 버려요.`,
+k:r`$x^2=|x|^2$`,a:r`(1) $x=\pm1$ (2) $x=0$ 또는 $x=1$`},
+345:{h:r`근은 식에 넣으면 성립하는 값이에요.`,
+p:r`$x^2-5x+a=0$ 의 한 근이 $2$
+구하는 것: $a$`,
+d:r`① $x=2$ 대입 ② $a$ 구하기`,
+s:r`$x=2$ 를 대입하면
+$$4-10+a=0$$
+$$\therefore\ a=6$$`,
+k:r`근 → 대입`,a:r`④ $6$`},
+346:{h:r`인수분해가 안 되면 근의 공식을 써요.`,
+p:r`$x^2+2x+5=0$
+구하는 것: 근`,
+d:r`① 일차항 계수가 짝수 → $b'$ 공식`,
+s:r`$b'=1$ 이므로
+$$x=-1\pm\sqrt{1-5}$$
+$$=-1\pm\sqrt{-4}=-1\pm2i$$`,
+k:r`$a=1$ 이면 $x=-b'\pm\sqrt{b'^2-c}$`,a:r`① $x=-1\pm2i$`},
+347:{h:r`근의 공식에 그대로 넣어 모양을 비교해요.`,
+p:r`$x^2-7x+2=0$ 의 근이 $\dfrac{m\pm\sqrt n}{2}$
+구하는 것: $m+n$`,
+d:r`① 근의 공식 ② $m,\ n$ 비교`,
+s:r`$$x=\dfrac{7\pm\sqrt{49-8}}{2}=\dfrac{7\pm\sqrt{41}}{2}$$
+$$m=7,\quad n=41$$
+$$\therefore\ m+n=48$$`,
+k:r`$x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$`,a:r`④ $48$`},
+348:{h:r`허근이면 $D<0$ 이에요.`,
+p:r`ㄱ. $x^2+x+3=0$
+ㄴ. $3x^2+x+1=0$
+ㄷ. $x^2+4x-1=0$
+ㄹ. $x^2-8x+16=0$
+구하는 것: 허근을 갖는 것`,
+d:r`① 각 식의 판별식 ② $D<0$ 인 것 고르기`,
+s:r`ㄱ. $D=1-12=-11<0$
+ㄴ. $D=1-12=-11<0$
+ㄷ. $\dfrac D4=4+1=5>0$
+ㄹ. $\dfrac D4=16-16=0$
+$$\therefore\ \text{ㄱ, ㄴ}$$`,
+k:r`$D<0$ 이면 서로 다른 두 허근`,a:r`③ ㄱ, ㄴ`},
+349:{h:r`실근을 가지면 $D\ge0$ 이에요. 중근도 실근이에요.`,
+p:r`ㄱ. $x^2-3x+5=0$
+ㄴ. $x^2+4x-1=0$
+ㄷ. $2x^2-4x+3=0$
+ㄹ. $3x^2-x-1=0$
+구하는 것: 실근을 갖는 것`,
+d:r`① 각 식의 판별식 ② $D\ge0$ 인 것 고르기`,
+s:r`ㄱ. $D=9-20=-11<0$
+ㄴ. $\dfrac D4=4+1=5>0$
+ㄷ. $\dfrac D4=4-6=-2<0$
+ㄹ. $D=1+12=13>0$
+$$\therefore\ \text{ㄴ, ㄹ}$$`,
+k:r`실근 ⇔ $D\ge0$`,a:r`④ ㄴ, ㄹ`},
+350:{h:r`중근이면 $D=0$ 이에요.`,
+p:r`$x^2+(k-1)x+1=0$ 이 중근
+$k$는 양의 실수`,
+d:r`① $D=0$ ② 양수 $k$ 고르기`,
+s:r`$$D=(k-1)^2-4=0$$
+$$k-1=\pm2$$
+$$k=3\ \text{또는}\ k=-1$$
+$k>0$ 이므로
+$$\therefore\ k=3$$`,
+c:r`$k$는 양수라서 $k=-1$ 은 버려요.`,
+k:r`중근 ⇔ $D=0$`,a:r`② $3$`},
+351:{h:r`먼저 중근 조건 $D=0$ 을 쓰고, $k$에 대한 항등식으로 봐요.`,
+p:r`$x^2+(2k+m)x+k^2+nk+n-1=0$ 이 $k$에 관계없이 중근
+구하는 것: $mn$`,
+d:r`① $D=0$ ② $k$에 대해 정리 ③ 계수가 모두 $0$`,
+s:r`$$D=(2k+m)^2-4(k^2+nk+n-1)=0$$
+$$4(m-n)k+m^2-4n+4=0$$
+$k$에 대한 항등식이므로
+$$m=n,\quad m^2-4n+4=0$$
+$$(m-2)^2=0\ \Rightarrow\ m=n=2$$
+$$\therefore\ mn=4$$`,
+k:r`"$k$에 관계없이" → $k$로 묶기`,a:r`② $4$`},
+352:{h:r`$D=0$ 이 모든 $k$에 대해 성립해야 해요.`,
+p:r`$x^2-2(k+a)x+k^2+bk+a^2-b+4=0$ 이 $k$에 관계없이 중근
+구하는 것: $a+b$`,
+d:r`① $\dfrac D4=0$ ② $k$에 대해 정리 ③ 계수가 모두 $0$`,
+s:r`$$\dfrac D4=(k+a)^2-(k^2+bk+a^2-b+4)=0$$
+$$(2a-b)k+b-4=0$$
+$k$에 대한 항등식이므로
+$$2a-b=0,\quad b-4=0$$
+$$b=4,\ a=2$$
+$$\therefore\ a+b=6$$`,
+k:r`항등식 $Ak+B=0$ → $A=0,\ B=0$`,a:r`② $6$`},
+353:{h:r`실근을 갖지 않는다는 것은 두 근이 모두 허근이라는 뜻이에요.`,
+p:r`$kx^2-4x+3=0$ 이 실근을 갖지 않는다
+구하는 것: 정수 $k$의 최솟값`,
+d:r`① 이차방정식이므로 $k\ne0$ ② $\dfrac D4<0$`,
+s:r`이차방정식이므로 $k\ne0$
+$$\dfrac D4=4-3k<0$$
+$$k>\dfrac43$$
+$$\therefore\ (\text{정수 }k\text{의 최솟값})=2$$`,
+k:r`실근이 없다 ⇔ $D<0$`,a:r`⑤ $2$`},
+354:{h:r`이차방정식이라는 조건과 $D\ge0$ 을 함께 써요.`,
+p:r`$(k-1)x^2+x+1=0$ 이 실근을 갖는다
+구하는 것: $k$의 값으로 옳지 않은 것`,
+d:r`① $k\ne1$ ② $D\ge0$ ③ 보기 비교`,
+s:r`이차방정식이므로 $k\ne1$
+$$D=1-4(k-1)=5-4k\ge0$$
+$$k\le\dfrac54$$
+따라서 $k\le\dfrac54$ 이고 $k\ne1$
+$$\therefore\ \text{옳지 않은 것은 }2$$`,
+c:r`$k=\dfrac54$ 는 $D=0$ (중근)이라 실근이므로 가능해요.`,
+k:r`이차방정식 → $x^2$의 계수 $\ne0$`,a:r`⑤ $2$`},
+355:{h:r`완전제곱식이면 $D=0$ 이에요. 변의 길이는 양수예요.`,
+p:r`$x^2+2(b+c)x+(a+c)^2$ 이 완전제곱식
+$a,b,c$는 삼각형의 세 변`,
+d:r`① $\dfrac D4=0$ ② 변의 길이는 양수 ③ 삼각형 모양`,
+s:r`$$\dfrac D4=(b+c)^2-(a+c)^2=0$$
+$$(b+c)^2=(a+c)^2$$
+$b+c>0,\ a+c>0$ 이므로
+$$b+c=a+c$$
+$$\therefore\ a=b$$`,
+k:r`완전제곱식 ⇔ $D=0$`,a:r`① $a=b$ 인 이등변삼각형`},
+356:{h:r`$x$에 대해 내림차순으로 먼저 정리해요.`,
+p:r`$b(1+x^2)+2ax+c(1-x^2)$ 이 완전제곱식
+$a,b,c$는 삼각형의 세 변`,
+d:r`① $x$에 대해 정리 ② $\dfrac D4=0$ ③ 세 변의 관계`,
+s:r`$$(b-c)x^2+2ax+(b+c)$$
+이차식이므로 $b\ne c$
+$$\dfrac D4=a^2-(b-c)(b+c)=0$$
+$$a^2-b^2+c^2=0$$
+$$\therefore\ b^2=a^2+c^2$$`,
+k:r`제곱의 합과 같아지는 변이 빗변`,a:r`③ 빗변이 $b$인 직각삼각형`},
+357:{h:r`두 근의 합과 곱 공식을 써요.`,
+p:r`$x^2-3x-4=0$
+구하는 것: 두 근의 합, 곱`,
+d:r`① $a,b,c$ 읽기 ② 합 $-\dfrac ba$, 곱 $\dfrac ca$`,
+s:r`1) (합) $=-\dfrac{-3}{1}=3$
+2) (곱) $=\dfrac{-4}{1}=-4$`,
+k:r`합 $-\dfrac ba$, 곱 $\dfrac ca$`,a:r`1) $3$ 2) $-4$`},
+358:{h:r`합은 부호를 바꾸는 것을 잊지 마세요.`,
+p:r`$3x^2+3x+1=0$
+구하는 것: 두 근의 합, 곱`,
+d:r`① 합 $-\dfrac ba$ ② 곱 $\dfrac ca$`,
+s:r`1) (합) $=-\dfrac33=-1$
+2) (곱) $=\dfrac13$`,
+k:r`합 $-\dfrac ba$, 곱 $\dfrac ca$`,a:r`1) $-1$ 2) $\dfrac13$`},
+359:{h:r`$x^2$의 계수 $2$로 나누는 것을 잊지 마세요.`,
+p:r`$2x^2-6x+5=0$
+구하는 것: 두 근의 합, 곱`,
+d:r`① 합 $-\dfrac ba$ ② 곱 $\dfrac ca$`,
+s:r`1) (합) $=-\dfrac{-6}{2}=3$
+2) (곱) $=\dfrac52$`,
+k:r`허근이어도 근과 계수의 관계는 성립한다.`,a:r`1) $3$ 2) $\dfrac52$`},
+360:{h:r`먼저 $\alpha+\beta,\ \alpha\beta$ 를 구하고, 나머지는 이 둘로 바꿔요.`,
+p:r`$x^2-4x+5=0$ 의 두 근 $\alpha,\beta$
+구하는 것: 여덟 가지 식의 값`,
+d:r`① 합·곱 ② 곱셈공식 변형 ③ 대입`,
+s:r`1) $\alpha+\beta=4$
+2) $\alpha\beta=5$
+3) $\alpha^2+\beta^2=16-10=6$
+4) $\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac45$
+5) $(\alpha+1)(\beta+1)=\alpha\beta+(\alpha+\beta)+1=10$
+6) $(\alpha-\beta)^2=16-20=-4$
+7) $\dfrac\beta\alpha+\dfrac\alpha\beta=\dfrac{\alpha^2+\beta^2}{\alpha\beta}=\dfrac65$
+8) $\alpha^3+\beta^3=64-3\cdot5\cdot4=4$`,
+c:r`두 근이 허근이라서 $(\alpha-\beta)^2$ 이 음수가 될 수 있어요.`,
+k:r`대칭식은 합과 곱으로 바꾼다.`,a:r`1) $4$ 2) $5$ 3) $6$ 4) $\dfrac45$ 5) $10$ 6) $-4$ 7) $\dfrac65$ 8) $4$`},
+361:{h:r`두 근의 비가 $1:4$ 이면 두 근을 $k,\ 4k$ 로 놓아요.`,
+p:r`$x^2-5(m-1)x-16m=0$ 의 두 근의 비 $1:4$
+구하는 것: $m$`,
+d:r`① 두 근 $k,\ 4k$ ② 합·곱 ③ 한 문자로 정리`,
+s:r`두 근을 $k,\ 4k$ 라 하면
+$$5k=5(m-1)\ \Rightarrow\ k=m-1$$
+$$4k^2=-16m$$
+$$4(m-1)^2=-16m$$
+$$m^2+2m+1=0$$
+$$\therefore\ m=-1$$`,
+k:r`비가 $1:4$ → $k,\ 4k$, 한 문자로 정리`,a:r`$-1$`},
+362:{h:r`두 근을 $2k,\ 3k$ 로 놓아요.`,
+p:r`**교재 오류 정정**
+$-15m$ 은 $-15x$ 로 고쳐요.
+$2x^2-15x+m=0$ 의 두 근의 비 $2:3$
+구하는 것: $m$`,
+d:r`① 두 근 $2k,\ 3k$ ② 합으로 $k$ 구하기 ③ 곱으로 $m$ 구하기`,
+s:r`두 근을 $2k,\ 3k$ 라 하면
+$$5k=\dfrac{15}{2}\ \Rightarrow\ k=\dfrac32$$
+두 근은 $3,\ \dfrac92$
+$$\dfrac m2=3\cdot\dfrac92=\dfrac{27}{2}$$
+$$\therefore\ m=27$$`,
+k:r`비가 $2:3$ → $2k,\ 3k$`,a:r`$27$`},
+363:{h:r`두 근을 $k,\ 2k$ 로 놓고 합과 곱을 써요.`,
+p:r`$x^2-(m+2)x+2m=0$ 의 두 근의 비 $1:2$
+구하는 것: $m$`,
+d:r`① 두 근 $k,\ 2k$ ② 합·곱 ③ 한 문자로 정리`,
+s:r`두 근을 $k,\ 2k$ 라 하면
+$$3k=m+2\ \Rightarrow\ m=3k-2$$
+$$2k^2=2m\ \Rightarrow\ m=k^2$$
+$$k^2-3k+2=0$$
+$$k=1\ \text{또는}\ k=2$$
+$$\therefore\ m=1\ \text{또는}\ m=4$$`,
+k:r`비 → 한 문자로 정리`,a:r`$m=1$ 또는 $m=4$`},
+364:{h:r`두 근의 차는 $(\alpha-\beta)^2$ 으로 써요.`,
+p:r`$x^2-(m-1)x+8=0$ 의 두 근의 차 $2$
+구하는 것: $m$`,
+d:r`① 합·곱 ② $(\alpha-\beta)^2=4$`,
+s:r`$$\alpha+\beta=m-1,\quad\alpha\beta=8$$
+$$(\alpha-\beta)^2=(m-1)^2-32=4$$
+$$(m-1)^2=36$$
+$$m-1=\pm6$$
+$$\therefore\ m=7\ \text{또는}\ m=-5$$`,
+k:r`$(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$`,a:r`$m=-5$ 또는 $m=7$`},
+365:{h:r`두 근의 차가 $1$ 이면 $(\alpha-\beta)^2=1$ 이에요.`,
+p:r`$x^2-(m-2)x+6=0$ 의 두 근의 차 $1$
+구하는 것: $m$`,
+d:r`① 합·곱 ② $(\alpha-\beta)^2=1$`,
+s:r`$$\alpha+\beta=m-2,\quad\alpha\beta=6$$
+$$(\alpha-\beta)^2=(m-2)^2-24=1$$
+$$m-2=\pm5$$
+$$\therefore\ m=7\ \text{또는}\ m=-3$$`,
+k:r`$(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$`,a:r`$m=-3$ 또는 $m=7$`},
+366:{h:r`$(\alpha+\beta)^2-4\alpha\beta=1$ 을 $m$의 식으로 써요.`,
+p:r`$x^2-(2m+1)x+3m=0$ 의 두 근의 차 $1$
+구하는 것: $m$`,
+d:r`① 합·곱 ② $(\alpha-\beta)^2=1$`,
+s:r`$$\alpha+\beta=2m+1,\quad\alpha\beta=3m$$
+$$(2m+1)^2-12m=1$$
+$$4m^2-8m=0$$
+$$4m(m-2)=0$$
+$$\therefore\ m=0\ \text{또는}\ m=2$$`,
+k:r`$(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$`,a:r`$m=0$ 또는 $m=2$`},
+367:{h:r`새 두 근의 합과 곱을 구해서 $x^2-(\text{합})x+(\text{곱})=0$ 에 넣어요.`,
+p:r`$x^2-3x+5=0$ 의 두 근 $\alpha,\beta$
+구하는 것: 새 두 근을 갖는 이차방정식 ($x^2$의 계수 $1$)`,
+d:r`① $\alpha+\beta,\ \alpha\beta$ ② 새 근의 합·곱 ③ 방정식`,
+s:r`$$\alpha+\beta=3,\quad\alpha\beta=5$$
+1) 합 $6$, 곱 $4\cdot5=20$
+$$x^2-6x+20=0$$
+2) 합 $5$, 곱 $5+3+1=9$
+$$x^2-5x+9=0$$
+3) 합 $4$, 곱 $20-6+1=15$
+$$x^2-4x+15=0$$
+4) 근이 $3,\ 5$ 이므로 합 $8$, 곱 $15$
+$$x^2-8x+15=0$$
+5) 합 $\dfrac35$, 곱 $\dfrac15$
+$$x^2-\dfrac35x+\dfrac15=0$$
+6) 합 $9-10=-1$, 곱 $25$
+$$x^2+x+25=0$$
+7) 합 $\dfrac{\alpha^2+\beta^2}{\alpha\beta}=-\dfrac15$, 곱 $1$
+$$x^2+\dfrac15x+1=0$$`,
+k:r`$x^2-(\text{두 근의 합})x+(\text{두 근의 곱})=0$`,a:r`1) $x^2-6x+20=0$
+2) $x^2-5x+9=0$
+3) $x^2-4x+15=0$
+4) $x^2-8x+15=0$
+5) $x^2-\dfrac35x+\dfrac15=0$
+6) $x^2+x+25=0$
+7) $x^2+\dfrac15x+1=0$`},
+368:{h:r`계수가 유리수이면 $\sqrt{\ }$ 앞의 부호를 바꾼 수도 근이에요.`,
+p:r`$x^2+ax+b=0$ 의 한 근이 $2+\sqrt3$
+$a,b$는 유리수
+구하는 것: 다른 한 근, $a,\ b$`,
+d:r`① 켤레근 ② 두 근의 합·곱 ③ $a,\ b$`,
+s:r`1) 계수가 유리수이므로 다른 한 근은
+$$x=2-\sqrt3$$
+2) (합) $=4=-a$
+(곱) $=1=b$
+$$\therefore\ a=-4,\ b=1$$`,
+k:r`켤레근 → 합과 곱 → 계수`,a:r`1) $2-\sqrt3$ 2) $a=-4,\ b=1$`},
+369:{h:r`계수가 유리수이면 $\sqrt{\ }$ 앞의 부호를 바꾼 수도 근이에요.`,
+p:r`$x^2+ax+b=0$ 의 한 근이 $1+\sqrt2$
+$a,b$는 유리수
+구하는 것: 다른 한 근, $a,\ b$`,
+d:r`① 켤레근 ② 두 근의 합·곱 ③ $a,\ b$`,
+s:r`1) 계수가 유리수이므로 다른 한 근은
+$$x=1-\sqrt2$$
+2) (합) $=2=-a$
+(곱) $=-1=b$
+$$\therefore\ a=-2,\ b=-1$$`,
+k:r`켤레근 → 합과 곱 → 계수`,a:r`1) $1-\sqrt2$ 2) $a=-2,\ b=-1$`},
+370:{h:r`계수가 실수이면 켤레복소수도 근이에요.`,
+p:r`$x^2+ax+b=0$ 의 한 근이 $1+2i$
+$a,b$는 유리수
+구하는 것: 다른 한 근, $a,\ b$`,
+d:r`① 켤레근 ② 두 근의 합·곱 ③ $a,\ b$`,
+s:r`1) 계수가 실수이므로 다른 한 근은
+$$x=1-2i$$
+2) (합) $=2=-a$
+(곱) $=5=b$
+$$\therefore\ a=-2,\ b=5$$`,
+k:r`켤레근 → 합과 곱 → 계수`,a:r`1) $1-2i$ 2) $a=-2,\ b=5$`},
+371:{h:r`계수가 실수이면 켤레복소수도 근이에요.`,
+p:r`$x^2+ax+b=0$ 의 한 근이 $2+\sqrt3\,i$
+$a,b$는 유리수
+구하는 것: 다른 한 근, $a,\ b$`,
+d:r`① 켤레근 ② 두 근의 합·곱 ③ $a,\ b$`,
+s:r`1) 계수가 실수이므로 다른 한 근은
+$$x=2-\sqrt3\,i$$
+2) (합) $=4=-a$
+(곱) $=7=b$
+$$\therefore\ a=-4,\ b=7$$`,
+k:r`켤레근 → 합과 곱 → 계수`,a:r`1) $2-\sqrt3\,i$ 2) $a=-4,\ b=7$`},
+372:{h:r`계수가 실수이면 켤레복소수도 근이에요.`,
+p:r`$x^2+ax+b=0$ 의 한 근이 $3+\sqrt2\,i$
+$a,b$는 유리수
+구하는 것: 다른 한 근, $a,\ b$`,
+d:r`① 켤레근 ② 두 근의 합·곱 ③ $a,\ b$`,
+s:r`1) 계수가 실수이므로 다른 한 근은
+$$x=3-\sqrt2\,i$$
+2) (합) $=6=-a$
+(곱) $=11=b$
+$$\therefore\ a=-6,\ b=11$$`,
+k:r`켤레근 → 합과 곱 → 계수`,a:r`1) $3-\sqrt2\,i$ 2) $a=-6,\ b=11$`},
+373:{h:r`합과 곱을 바로 구해서 대입해요.`,
+p:r`$x^2+2x-1=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\alpha+\beta-\alpha\beta$`,
+d:r`① 합·곱 ② 대입`,
+s:r`$$\alpha+\beta=-2,\quad\alpha\beta=-1$$
+$$\therefore\ \alpha+\beta-\alpha\beta=-2-(-1)=-1$$`,
+k:r`합 $-\dfrac ba$, 곱 $\dfrac ca$`,a:r`② $-1$`},
+374:{h:r`$\alpha^3+\beta^3$ 을 합과 곱으로 바꿔요.`,
+p:r`$x^2+2x+2=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\alpha^3+\beta^3$`,
+d:r`① 합·곱 ② 세제곱의 합 공식`,
+s:r`$$\alpha+\beta=-2,\quad\alpha\beta=2$$
+$$\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)$$
+$$=-8+12=4$$`,
+k:r`$\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)$`,a:r`④ $4$`},
+375:{h:r`첫 식에서는 곱, 둘째 식에서는 합이 필요해요.`,
+p:r`$x^2-12x+6=0$ 의 두 근 $a,b$
+$6x^2-12x+1=0$ 의 두 근 $c,d$
+구하는 것: $a\times b+c+d$`,
+d:r`① $ab$ ② $c+d$ ③ 더하기`,
+s:r`$$ab=6$$
+$$c+d=\dfrac{12}{6}=2$$
+$$\therefore\ ab+c+d=8$$`,
+k:r`필요한 것만 골라 구한다.`,a:r`⑤ $8$`},
+376:{h:r`전개하면 합과 곱만 남아요.`,
+p:r`$3x^2-2x+4=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $(\alpha+1)(\beta+1)$`,
+d:r`① 합·곱 ② 전개해서 대입`,
+s:r`$$\alpha+\beta=\dfrac23,\quad\alpha\beta=\dfrac43$$
+$$(\alpha+1)(\beta+1)=\alpha\beta+\alpha+\beta+1$$
+$$=\dfrac43+\dfrac23+1=3$$`,
+k:r`전개 → 합·곱 대입`,a:r`⑤ $3$`},
+377:{h:r`새 두 근은 $\alpha+\beta$ 의 값과 $\alpha\beta$ 의 값이에요.`,
+p:r`$x^2-2x+3=0$ 의 두 근 $\alpha,\beta$
+새 두 근 $\alpha+\beta,\ \alpha\beta$, $x^2$의 계수 $2$
+구하는 것: 일차항의 계수`,
+d:r`① 새 두 근 ② 합·곱 ③ 앞에 $2$ 곱하기`,
+s:r`$$\alpha+\beta=2,\quad\alpha\beta=3$$
+새 두 근은 $2,\ 3$
+$$2(x^2-5x+6)=2x^2-10x+12$$
+$$\therefore\ (\text{일차항의 계수})=-10$$`,
+k:r`$a\{x^2-(\text{합})x+(\text{곱})\}=0$`,a:r`① $-10$`},
+378:{h:r`$\alpha+\beta$, $\alpha\beta$ 값이 새 방정식의 두 근이에요.`,
+p:r`$2x^2-3x+1=0$ 의 두 근 $\alpha,\beta$
+새 두 근 $\alpha+\beta,\ \alpha\beta$, $x^2$의 계수 $4$`,
+d:r`① 새 두 근 ② 합·곱 ③ 앞에 $4$ 곱하기`,
+s:r`$$\alpha+\beta=\dfrac32,\quad\alpha\beta=\dfrac12$$
+새 두 근의 합 $2$, 곱 $\dfrac34$
+$$4\left(x^2-2x+\dfrac34\right)=0$$
+$$\therefore\ 4x^2-8x+3=0$$`,
+k:r`괄호 안의 모든 항에 $4$를 곱한다.`,a:r`④ $4x^2-8x+3=0$`},
+379:{h:r`역수를 근으로 가지면 계수의 순서가 거꾸로 돼요.`,
+p:r`$2x^2-x+3=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\dfrac1\alpha,\ \dfrac1\beta$ 를 두 근으로 하는 방정식`,
+d:r`① 합·곱 ② 역수의 합·곱 ③ 방정식`,
+s:r`$$\alpha+\beta=\dfrac12,\quad\alpha\beta=\dfrac32$$
+$$\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac13$$
+$$\dfrac1\alpha\cdot\dfrac1\beta=\dfrac23$$
+$$x^2-\dfrac13x+\dfrac23=0$$
+$$\therefore\ 3x^2-x+2=0$$`,
+k:r`근이 역수면 계수는 역순!`,a:r`① $3x^2-x+2=0$`},
+380:{h:r`역수 근이면 계수 순서를 거꾸로! 이차항 계수는 $5$예요.`,
+p:r`$2x^2-3x+5=0$ 의 두 근 $\alpha,\beta$
+새 두 근 $\dfrac1\alpha,\ \dfrac1\beta$, 이차항의 계수 $5$`,
+d:r`① 계수를 역순으로 ② 이차항 계수 확인`,
+s:r`근이 역수이면 계수는 역순이므로
+$$5x^2-3x+2=0$$
+이차항의 계수가 $5$이므로 그대로가 답이에요.`,
+k:r`$ax^2+bx+c=0$ 의 근의 역수 → $cx^2+bx+a=0$`,a:r`② $5x^2-3x+2=0$`},
+381:{h:r`새 두 근의 합과 곱을 구해요.`,
+p:r`$x^2-3x+5=0$ 의 두 근 $\alpha,\beta$
+새 두 근 $2\alpha+1,\ 2\beta+1$`,
+d:r`① 합·곱 ② 새 근의 합·곱 ③ 방정식`,
+s:r`$$\alpha+\beta=3,\quad\alpha\beta=5$$
+(합) $=2(\alpha+\beta)+2=8$
+(곱) $=4\alpha\beta+2(\alpha+\beta)+1=27$
+$$\therefore\ x^2-8x+27=0$$`,
+k:r`$x^2-(\text{합})x+(\text{곱})=0$`,a:r`⑤ $x^2-8x+27=0$`},
+382:{h:r`$\alpha$를 방정식에 넣으면 $\alpha^2$을 일차식으로 바꿀 수 있어요.`,
+p:r`$x^2-2x+2=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $(\alpha^2-3\alpha+3)(\beta^2-3\beta+3)$`,
+d:r`① 근 대입 ② 차수 낮추기 ③ 합·곱`,
+s:r`$\alpha^2=2\alpha-2$ 이므로
+$$\alpha^2-3\alpha+3=1-\alpha$$
+$$\beta^2-3\beta+3=1-\beta$$
+$$(1-\alpha)(1-\beta)=1-(\alpha+\beta)+\alpha\beta$$
+$$=1-2+2=1$$`,
+k:r`근을 대입하면 차수를 낮출 수 있다.`,a:r`② $1$`},
+383:{h:r`$\alpha^2=-2\alpha+7$ 을 분모에 넣어 보세요.`,
+p:r`$x^2+2x-7=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\dfrac{\beta}{\alpha^2+\alpha-7}+\dfrac{\alpha}{\beta^2+\beta-7}$`,
+d:r`① 근 대입으로 분모 정리 ② 통분 ③ 합·곱`,
+s:r`$\alpha^2=7-2\alpha$ 이므로
+$$\alpha^2+\alpha-7=-\alpha,\quad\beta^2+\beta-7=-\beta$$
+$$\text{식}=-\dfrac\beta\alpha-\dfrac\alpha\beta=-\dfrac{\alpha^2+\beta^2}{\alpha\beta}$$
+$\alpha+\beta=-2,\ \alpha\beta=-7$ 이므로
+$$\alpha^2+\beta^2=4+14=18$$
+$$\therefore\ -\dfrac{18}{-7}=\dfrac{18}{7}$$`,
+k:r`분모의 차수부터 낮춘다.`,a:r`③ $\dfrac{18}{7}$`},
+384:{h:r`분모가 상수로 바뀌는지 확인해 보세요.`,
+p:r`$x^2-3x-3=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\dfrac{\alpha^2}{\alpha^2-3\alpha-2}+\dfrac{\beta^2}{\beta^2-3\beta-2}$`,
+d:r`① 근 대입으로 분모 정리 ② 합·곱`,
+s:r`$\alpha^2-3\alpha=3$ 이므로
+$$\alpha^2-3\alpha-2=1$$
+$\beta$도 마찬가지이므로
+$$\text{식}=\alpha^2+\beta^2$$
+$$=(\alpha+\beta)^2-2\alpha\beta=9+6=15$$`,
+k:r`분모에 방정식과 같은 모양이 있는지 본다.`,a:r`⑤ $15$`},
+385:{h:r`분모 $\beta^2-5\beta$ 는 방정식에서 바로 값이 나와요.`,
+p:r`$x^2-5x-5=0$ 의 두 근 $\alpha,\beta$
+구하는 것: $\dfrac{\alpha}{\beta^2-5\beta}+\dfrac{\beta}{\alpha^2-5\alpha}$`,
+d:r`① 근 대입 ② 분모 값 ③ 두 근의 합`,
+s:r`$\beta^2-5\beta=5,\ \alpha^2-5\alpha=5$ 이므로
+$$\text{식}=\dfrac{\alpha+\beta}{5}=\dfrac55=1$$`,
+k:r`근을 대입하면 분모가 상수가 된다.`,a:r`① $1$`},
+386:{h:r`계수가 실수이면 켤레복소수도 근이에요.`,
+p:r`$x^2-ax+b=0$ 의 한 근이 $1+2i$
+$a,b$는 실수`,
+d:r`① 켤레근 ② 합·곱`,
+s:r`다른 한 근은 $1-2i$
+$$a=(1+2i)+(1-2i)=2$$
+$$b=(1+2i)(1-2i)=5$$
+$$\therefore\ ab=10$$`,
+k:r`$(p+qi)(p-qi)=p^2+q^2$`,a:r`⑤ $10$`},
+387:{h:r`다른 한 근은 $5+2i$ 예요.`,
+p:r`$x^2+ax+29=0$ 의 한 근이 $5-2i$
+$a$는 실수`,
+d:r`① 켤레근 ② 두 근의 합`,
+s:r`다른 한 근은 $5+2i$
+(두 근의 합) $=10=-a$
+$$\therefore\ a=-10$$`,
+k:r`계수가 실수 → 켤레근`,a:r`① $-10$`},
+388:{h:r`$=0$ 으로 놓고 근을 구한 뒤 $(x-\alpha)(x-\beta)$ 로 써요.`,
+p:r`$x^2-2x-2$ 를 인수분해`,
+d:r`① $=0$ 의 근 ② $(x-\alpha)(x-\beta)$`,
+s:r`$x^2-2x-2=0$ 의 근은
+$$x=1\pm\sqrt3$$
+$$\therefore\ (x-1-\sqrt3)(x-1+\sqrt3)$$`,
+k:r`$ax^2+bx+c=a(x-\alpha)(x-\beta)$`,a:r`① $(x-1-\sqrt3)(x-1+\sqrt3)$`},
+389:{h:r`근을 구하면 허근이 나와요.`,
+p:r`$x^2-2x+4$ 를 복소수 범위에서 인수분해`,
+d:r`① $=0$ 의 근 ② $(x-\alpha)(x-\beta)$`,
+s:r`$x^2-2x+4=0$ 의 근은
+$$x=1\pm\sqrt{-3}=1\pm\sqrt3\,i$$
+$$\therefore\ (x-1+\sqrt3\,i)(x-1-\sqrt3\,i)$$`,
+k:r`복소수 범위에서는 모든 이차식이 인수분해된다.`,a:r`④ $(x-1+\sqrt3\,i)(x-1-\sqrt3\,i)$`},
+390:{h:r`$y=a(x-p)^2+q$ 의 꼭짓점은 $(p,\,q)$ 예요.`,
+p:r`$y=x^2-3$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① 표준형 읽기 ② 그래프 그리기`,
+s:r`꼭짓점 $(0,\,-3)$
+축의 방정식 $x=0$
+@G`,
+g:{h:"x",v:"y",x:[-3,3],c:[[x=>x*x-3,-2.6,2.6]],pt:[[0,-3,"(0,\\,-3)"]]},
+k:r`$y=ax^2+q$ 는 $y$축이 축`,a:r`꼭짓점 $(0,\,-3)$, 축 $x=0$`},
+391:{h:r`이미 표준형이에요. 괄호 안이 $0$이 되는 $x$가 축이에요.`,
+p:r`$y=-2(x+2)^2+8$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① 표준형 읽기 ② 축과의 교점 ③ 그래프`,
+s:r`꼭짓점 $(-2,\,8)$
+축의 방정식 $x=-2$
+@G`,
+g:{h:"x",v:"y",x:[-5,1.5],c:[[x=>-2*(x+2)**2+8,-4.5,.5]],pt:[[-2,8,"(-2,\\,8)"],[-4,0,"-4"]]},
+k:r`$a<0$ 이면 위로 볼록`,a:r`꼭짓점 $(-2,\,8)$, 축 $x=-2$`},
+392:{h:r`완전제곱식으로 바꿔요.`,
+p:r`$y=x^2-2x$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① 표준형 ② 그래프`,
+s:r`$$y=(x-1)^2-1$$
+꼭짓점 $(1,\,-1)$
+축의 방정식 $x=1$
+@G`,
+g:{h:"x",v:"y",x:[-1.5,3.5],c:[[x=>x*x-2*x,-1,3]],pt:[[1,-1,"(1,\\,-1)"],[2,0,"2"]]},
+k:r`$x$의 계수의 반을 제곱해서 더하고 뺀다.`,a:r`꼭짓점 $(1,\,-1)$, 축 $x=1$`},
+393:{h:r`$-$ 부호로 먼저 묶어 보세요.`,
+p:r`$y=-x^2-4x-4$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① 표준형 ② 그래프`,
+s:r`$$y=-(x+2)^2$$
+꼭짓점 $(-2,\,0)$
+축의 방정식 $x=-2$
+@G`,
+g:{h:"x",v:"y",x:[-5,1],c:[[x=>-((x+2)**2),-4.4,.4]],pt:[[-2,0,"-2"],[0,-4,"-4"]]},
+k:r`꼭짓점이 $x$축 위 → $x$축에 접한다.`,a:r`꼭짓점 $(-2,\,0)$, 축 $x=-2$`},
+394:{h:r`$x^2$의 계수 $2$로 $x$항까지만 묶어요.`,
+p:r`$y=2x^2-12x+5$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① $2$로 묶기 ② 표준형 ③ 그래프`,
+s:r`$$y=2(x^2-6x)+5$$
+$$=2(x-3)^2-13$$
+꼭짓점 $(3,\,-13)$
+축의 방정식 $x=3$
+@G`,
+g:{h:"x",v:"y",x:[-1,7],c:[[x=>2*(x-3)**2-13,-.2,6.2]],pt:[[3,-13,"(3,\\,-13)"],[0,5,"5"]]},
+k:r`묶은 뒤 더한 수에는 $2$를 곱해서 뺀다.`,a:r`꼭짓점 $(3,\,-13)$, 축 $x=3$`},
+395:{h:r`$-3$으로 $x$항까지만 묶어요.`,
+p:r`$y=-3x^2-6x+1$
+구하는 것: 꼭짓점, 축, 그래프`,
+d:r`① $-3$으로 묶기 ② 표준형 ③ 그래프`,
+s:r`$$y=-3(x^2+2x)+1$$
+$$=-3(x+1)^2+4$$
+꼭짓점 $(-1,\,4)$
+축의 방정식 $x=-1$
+@G`,
+g:{h:"x",v:"y",x:[-3.5,1.5],c:[[x=>-3*(x+1)**2+4,-2.8,.8]],pt:[[-1,4,"(-1,\\,4)"],[0,1,"1"]]},
+k:r`음수로 묶을 때 부호에 주의`,a:r`꼭짓점 $(-1,\,4)$, 축 $x=-1$`},
+396:{h:r`볼록한 방향, 축의 위치, $y$절편 순서로 봐요.`,
+p:r`$y=ax^2+bx+c$ 의 그래프 4개
+구하는 것: $a,b,c$의 부호`,
+d:r`① 볼록 방향 → $a$ ② 축 $x=-\dfrac{b}{2a}$ → $b$ ③ $y$절편 → $c$`,
+s:r`1) 아래로 볼록, 축이 왼쪽, $y$절편 양수
+@G
+$$a>0,\ b>0,\ c>0$$
+2) 아래로 볼록, 축이 오른쪽, $y$절편 음수
+@G
+$$a>0,\ b<0,\ c<0$$
+3) 위로 볼록, 축이 오른쪽, $y$절편 음수
+@G
+$$a<0,\ b>0,\ c<0$$
+4) 위로 볼록, 축이 왼쪽, $y$절편 양수
+@G
+$$a<0,\ b<0,\ c>0$$`,
+g:[{h:"x",v:"y",x:[-5,1.5],c:[[x=>(x+2)**2-1,-4.4,.4]],pt:[]},{h:"x",v:"y",x:[-2,4],c:[[x=>(x-1)**2-3,-1.8,3.8]],pt:[]},{h:"x",v:"y",x:[-1.5,4.5],c:[[x=>-((x-2)**2)+1,-.2,4.2]],pt:[]},{h:"x",v:"y",x:[-4,2],c:[[x=>-((x+1)**2)+3,-3.6,1.6]],pt:[]}],
+k:r`축이 $y$축의 왼쪽이면 $a,b$는 같은 부호, 오른쪽이면 다른 부호`,a:r`1) $a>0,\ b>0,\ c>0$
+2) $a>0,\ b<0,\ c<0$
+3) $a<0,\ b>0,\ c<0$
+4) $a<0,\ b<0,\ c>0$`},
+397:{h:r`꼭짓점을 알면 $y=a(x-p)^2+q$ 로 놓아요.`,
+p:r`꼭짓점 $(2,\,1)$, 점 $(3,\,2)$ 를 지남
+구하는 것: $y$절편`,
+d:r`① 표준형으로 놓기 ② 점 대입 ③ $x=0$`,
+s:r`$y=a(x-2)^2+1$ 에 $(3,\,2)$ 를 대입하면
+$$a=1$$
+$x=0$ 이면
+$$\therefore\ y=4+1=5$$`,
+k:r`꼭짓점 → 표준형`,a:r`② $5$`},
+398:{h:r`축이 $x=1$ 이니까 $y=a(x-1)^2+q$ 로 놓아요.`,
+p:r`축 $x=1$, 두 점 $(2,\,0),\ (-1,\,6)$
+점 $(-2,\,k)$ 를 지남`,
+d:r`① 식 놓기 ② 두 점 대입 ③ $x=-2$ 대입`,
+s:r`$y=a(x-1)^2+q$ 라 하면
+$$a+q=0,\quad 4a+q=6$$
+$$a=2,\ q=-2$$
+$x=-2$ 이면
+$$\therefore\ k=2\cdot9-2=16$$`,
+k:r`축 → $y=a(x-p)^2+q$`,a:r`$16$`},
+399:{h:r`$x$절편을 알면 $y=a(x-\alpha)(x-\beta)$ 로 놓아요.`,
+p:r`$x$축과 $(-3,\,0),\ (-1,\,0)$ 에서 만남
+꼭짓점의 $y$좌표 $-2$
+구하는 것: $f(1)$`,
+d:r`① 식 놓기 ② 축에서 꼭짓점 ③ $f(1)$`,
+s:r`$f(x)=a(x+3)(x+1)$
+축은 $x=-2$ 이므로
+$$f(-2)=-a=-2\ \Rightarrow\ a=2$$
+$$\therefore\ f(1)=2\cdot4\cdot2=16$$`,
+k:r`축은 두 $x$절편의 한가운데`,a:r`④ $16$`},
+400:{h:r`점 $(0,\,8)$ 에서 $c$가 바로 나와요.`,
+p:r`$y=ax^2+bx+c$ 가 $(0,\,8),\ (1,\,3),\ (3,\,-1)$ 을 지남
+구하는 것: $a-b-c$`,
+d:r`① $c$ ② 두 점 대입 ③ 연립`,
+s:r`$c=8$
+$$a+b=-5$$
+$$9a+3b=-9\ \Rightarrow\ 3a+b=-3$$
+$$a=1,\ b=-6$$
+$$\therefore\ a-b-c=1+6-8=-1$$`,
+k:r`세 점 → 미지수 $3$개, 식 $3$개`,a:r`$-1$`},
+401:{h:r`$x$축과의 교점은 $y=0$ 을 놓고 풀어요.`,
+p:r`다섯 이차함수
+구하는 것: $x$축과의 교점의 $x$좌표`,
+d:r`① $y=0$ ② 인수분해 또는 근의 공식`,
+s:r`교점의 $x$좌표는 $y=0$ 의 **실근**이에요.
+1) $2x(x-3)=0$ → $x=0,\ 3$
+2) $(x-5)(x+2)=0$ → $x=-2,\ 5$
+3) $x^2-4x-2=0$ → $x=2\pm\sqrt6$
+4) $x^2-5x+2=0$ → $x=\dfrac{5\pm\sqrt{17}}{2}$
+5) $-(2x-1)^2=0$ → $x=\dfrac12$`,
+k:r`그래프의 교점의 $x$좌표 = 방정식의 **실근**`,a:r`1) $0,\ 3$ 2) $-2,\ 5$ 3) $2\pm\sqrt6$ 4) $\dfrac{5\pm\sqrt{17}}{2}$ 5) $\dfrac12$`},
+402:{h:r`판별식의 부호로 개수를 알 수 있어요.`,
+p:r`다섯 이차함수
+구하는 것: $x$축과의 교점의 개수`,
+d:r`① $y=0$ 의 판별식 ② 부호로 개수`,
+s:r`1) $D=1-12<0$ → $0$개
+2) $\dfrac D4=4-4=0$ → $1$개
+3) $D=1+8>0$ → $2$개
+4) $\dfrac D4=9-9=0$ → $1$개
+5) $D=1-8<0$ → $0$개`,
+k:r`$D>0$ 두 개, $D=0$ 한 개, $D<0$ 없음`,a:r`1) $0$ 2) $1$ 3) $2$ 4) $1$ 5) $0$`},
+403:{h:r`두 식을 같다고 놓고 풀어요.`,
+p:r`포물선과 직선 네 쌍
+구하는 것: 교점의 $x$좌표`,
+d:r`① 두 식을 연립 ② 방정식 풀기`,
+s:r`교점의 $x$좌표는 연립한 방정식의 **실근**이에요.
+1) $x^2-5x+4=0$ → $x=1,\ 4$
+2) $x^2-4x+4=0$ → $x=2$
+3) $x^2+3x+1=0$ → $x=\dfrac{-3\pm\sqrt5}{2}$
+4) $2x^2+x-1=0$ → $x=-1,\ \dfrac12$`,
+k:r`교점 → 연립`,a:r`1) $1,\ 4$ 2) $2$ 3) $\dfrac{-3\pm\sqrt5}{2}$ 4) $-1,\ \dfrac12$`},
+404:{h:r`연립한 방정식의 판별식을 봐요.`,
+p:r`포물선과 직선 세 쌍
+구하는 것: 위치 관계`,
+d:r`① 연립 ② 판별식의 부호`,
+s:r`1) $x^2+8x-1=0$
+$\dfrac D4=17>0$ → 서로 다른 두 점
+2) $3x^2-6x+3=0$
+$\dfrac D4=0$ → 접한다.
+3) $-2x^2+6x-5=0$
+$\dfrac D4=9-10<0$ → 만나지 않는다.`,
+k:r`$D>0$ 두 점, $D=0$ 접함, $D<0$ 안 만남`,a:r`1) 서로 다른 두 점 2) 접한다 3) 만나지 않는다`},
+405:{h:r`수직인 두 직선은 기울기의 곱이 $-1$ 이에요.`,
+p:r`포물선에 접하고 주어진 직선에 수직인 직선`,
+d:r`① 기울기 구하기 ② $y=mx+n$ 과 연립 ③ $D=0$`,
+s:r`1) 기울기는 $2$ → $y=2x+n$
+$$x^2+2x+n-2=0$$
+$$\dfrac D4=1-(n-2)=0\ \Rightarrow\ n=3$$
+2) 기울기는 $-2$ → $y=-2x+n$
+$$x^2+4x-3-n=0$$
+$$\dfrac D4=4+3+n=0\ \Rightarrow\ n=-7$$`,
+k:r`접한다 ⇔ $D=0$`,a:r`1) $y=2x+3$ 2) $y=-2x-7$`},
+406:{h:r`점 $P$를 지나는 직선은 $y=m(x-p)+q$ 로 놓아요.`,
+p:r`점 $P$를 지나고 포물선에 접하는 직선`,
+d:r`① 직선 놓기 ② 연립 ③ $D=0$`,
+s:r`1) $y=m(x-2)+3$
+$$x^2-(m+3)x+2m+2=0$$
+$$D=m^2-2m+1=0\ \Rightarrow\ m=1$$
+2) $y=m(x-1)+1$
+$$2x^2-(m+3)x+m+1=0$$
+$$D=m^2-2m+1=0\ \Rightarrow\ m=1$$`,
+k:r`지나는 점 → 기울기만 미지수`,a:r`1) $y=x+1$ 2) $y=x$`},
+407:{h:r`그래프에서 $x$절편을 읽어요.`,
+p:r`$y=x^2+ax+b$ 의 $x$절편 $-2,\ 3$
+구하는 것: $a+b$`,
+d:r`① 인수분해 꼴 ② 계수 비교`,
+s:r`@G
+$$y=(x+2)(x-3)=x^2-x-6$$
+$$\therefore\ a+b=-7$$`,
+g:{h:"x",v:"y",x:[-4,5],c:[[x=>(x+2)*(x-3),-3,4]],pt:[[-2,0,"-2"],[3,0,"3"]]},
+k:r`$x$절편 = 방정식의 **실근**`,a:r`② $-7$`},
+408:{h:r`$x$절편 두 개가 방정식의 두 근이에요.`,
+p:r`$y=x^2+ax+b$ 의 $x$절편 $-3,\ 5$
+구하는 것: $ab$`,
+d:r`① 인수분해 꼴 ② 계수 비교`,
+s:r`@G
+$$y=(x+3)(x-5)=x^2-2x-15$$
+$$\therefore\ ab=30$$`,
+g:{h:"x",v:"y",x:[-5,7],c:[[x=>(x+3)*(x-5),-4,6]],pt:[[-3,0,"-3"],[5,0,"5"]]},
+k:r`$x$절편 → 인수분해 꼴`,a:r`$30$`},
+409:{h:r`$x$절편과 $y$절편을 모두 읽어요.`,
+p:r`$x$절편 $-2,\ 1$, $y$절편 $-2$
+구하는 것: $a^2+b^2+c^2$`,
+d:r`① $y=a(x+2)(x-1)$ ② $y$절편으로 $a$`,
+s:r`@G
+$y=a(x+2)(x-1)$ 에서 $x=0$ 이면
+$$-2a=-2\ \Rightarrow\ a=1$$
+$$y=x^2+x-2$$
+$$\therefore\ a^2+b^2+c^2=1+1+4=6$$`,
+g:{h:"x",v:"y",x:[-3.5,2.5],c:[[x=>(x+2)*(x-1),-3,2]],pt:[[-2,0,"-2"],[1,0,"1"],[0,-2,"-2"]]},
+k:r`세 조건 → 세 계수`,a:r`$6$`},
+410:{h:r`$H$가 원점이면 $A,\ B,\ C$의 좌표를 바로 쓸 수 있어요.`,
+p:r`$\overline{AC}=4$, $\overline{BH}=2$
+$H$가 원점
+구하는 것: 이차함수의 식`,
+d:r`① 점의 좌표 ② 꼭짓점 $(0,\,2)$ ③ 점 $C$ 대입`,
+s:r`$A(-2,\,0),\ B(0,\,2),\ C(2,\,0)$
+@G
+$y=ax^2+2$ 에 $(2,\,0)$ 을 대입하면
+$$a=-\dfrac12$$
+$$\therefore\ y=-\dfrac12x^2+2$$`,
+g:{h:"x",v:"y",x:[-3,3],c:[[x=>-.5*x*x+2,-2,2]],pt:[[-2,0,"\\mathrm{A}"],[0,2,"\\mathrm{B}"],[2,0,"\\mathrm{C}"]]},
+k:r`대칭축을 $y$축으로 놓으면 식이 간단하다.`,a:r`$y=-\dfrac12x^2+2$`},
+411:{h:r`두 점 사이의 거리는 두 근의 차예요.`,
+p:r`$y=3x^2+ax-2$ 의 $x$축과의 두 교점 사이의 거리 $\dfrac53$
+구하는 것: $a$의 값의 곱`,
+d:r`① 합·곱 ② $(\alpha-\beta)^2=\dfrac{25}{9}$`,
+s:r`두 교점의 $x$좌표를 $\alpha,\ \beta$ 라 하면
+$$\alpha+\beta=-\dfrac a3,\quad\alpha\beta=-\dfrac23$$
+$$(\alpha-\beta)^2=\dfrac{a^2}{9}+\dfrac83=\dfrac{25}{9}$$
+$$a^2=1\ \Rightarrow\ a=\pm1$$
+$$\therefore\ (\text{곱})=-1$$`,
+k:r`거리 = $|\alpha-\beta|$`,a:r`$-1$`},
+412:{h:r`거리 $3$은 $|\alpha-\beta|=3$ 이에요.`,
+p:r`$y=x^2+kx-2$ 의 두 교점 사이의 거리 $3$
+$k$는 양수`,
+d:r`① 합·곱 ② $(\alpha-\beta)^2=9$`,
+s:r`$$\alpha+\beta=-k,\quad\alpha\beta=-2$$
+$$(\alpha-\beta)^2=k^2+8=9$$
+$k>0$ 이므로
+$$\therefore\ k=1$$`,
+c:r`$k$는 양수라서 $-1$ 은 버려요.`,
+k:r`$(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$`,a:r`$1$`},
+413:{h:r`$x$축에 접하면 $D=0$ 이에요.`,
+p:r`$y=x^2-2kx+2k^2+4k-5$ 가 $x$축에 접함
+구하는 것: $k$의 값의 합`,
+d:r`① $\dfrac D4=0$ ② 두 근의 합`,
+s:r`$$\dfrac D4=k^2-(2k^2+4k-5)=0$$
+$$k^2+4k-5=0$$
+$$(k+5)(k-1)=0$$
+$$\therefore\ (\text{합})=-4$$`,
+k:r`접한다 ⇔ $D=0$`,a:r`④ $-4$`},
+414:{h:r`$D=0$ 을 $k$에 대한 방정식으로 정리해요.`,
+p:r`$y=x^2-(k-1)x+k^2+k-2$ 가 $x$축에 접함
+구하는 것: $k$의 값의 합`,
+d:r`① $D=0$ ② $D'$으로 실근 확인 ③ 합`,
+s:r`$$D=(k-1)^2-4(k^2+k-2)=0$$
+$$-3k^2-6k+9=0$$
+$$k^2+2k-3=0$$
+$$\therefore\ (\text{합})=-2$$`,
+k:r`접한다 ⇔ $D=0$`,a:r`$-2$`},
+415:{h:r`서로 다른 두 점이면 $D>0$ 이에요.`,
+p:r`$y=x^2-2(k+1)x+k^2-7$
+구하는 것: 정수 $k$의 최솟값`,
+d:r`① $\dfrac D4>0$ ② 정수 고르기`,
+s:r`$$\dfrac D4=(k+1)^2-(k^2-7)>0$$
+$$2k+8>0\ \Rightarrow\ k>-4$$
+$$\therefore\ -3$$`,
+k:r`두 점에서 만남 ⇔ $D>0$`,a:r`$-3$`},
+416:{h:r`항상 접하면 $D=0$ 이 $k$에 대한 항등식이에요.`,
+p:r`$y=x^2+2(a+k)x+k^2+6k+b$ 가 $k$에 관계없이 $x$축에 접함
+구하는 것: $ab$`,
+d:r`① $\dfrac D4=0$ ② $k$에 대해 정리 ③ 계수가 $0$`,
+s:r`$$\dfrac D4=(a+k)^2-(k^2+6k+b)=0$$
+$$(2a-6)k+a^2-b=0$$
+$$a=3,\ b=9$$
+$$\therefore\ ab=27$$`,
+k:r`"관계없이" → 항등식`,a:r`④ $27$`},
+417:{h:r`연립해서 $D>0$`,
+p:r`$y=x^2-4x+k$ 와 $y=x+3$ 이 두 점에서 만남
+구하는 것: 자연수 $k$의 개수`,
+d:r`① 연립 ② $D>0$ ③ 자연수 세기`,
+s:r`$$x^2-5x+k-3=0$$
+$$D=25-4(k-3)>0$$
+$$k<\dfrac{37}{4}$$
+$$\therefore\ 1,2,\cdots,9\ \text{의 }9\text{개}$$`,
+k:r`두 점 ⇔ $D>0$`,a:r`④ $9$`},
+418:{h:r`연립한 방정식의 $D>0$`,
+p:r`$y=x^2-x+k$ 와 $y=2x+5$ 가 두 점에서 만남
+구하는 것: 자연수 $k$의 개수`,
+d:r`① 연립 ② $D>0$ ③ 자연수 세기`,
+s:r`$$x^2-3x+k-5=0$$
+$$D=9-4(k-5)>0$$
+$$k<\dfrac{29}{4}$$
+$$\therefore\ 7\text{개}$$`,
+k:r`두 점 ⇔ $D>0$`,a:r`$7$`},
+419:{h:r`만나지 않으면 $D<0$`,
+p:r`$y=-x^2+3x-k$ 와 $y=4x-3$ 이 만나지 않음
+구하는 것: 자연수 $k$의 최솟값`,
+d:r`① 연립 ② $D<0$`,
+s:r`$$x^2+x+k-3=0$$
+$$D=1-4(k-3)<0$$
+$$k>\dfrac{13}{4}$$
+$$\therefore\ 4$$`,
+k:r`만나지 않음 ⇔ $D<0$`,a:r`$4$`},
+420:{h:r`"항상 위쪽"이면 두 그래프가 만나지 않아요.`,
+p:r`$y=x^2-2kx+3$ 이 $y=-4x-k^2$ 보다 항상 위
+구하는 것: 정수 $k$의 최솟값`,
+d:r`① (포물선) $-$ (직선) $>0$ ② $D<0$`,
+s:r`모든 $x$에서
+$$x^2-2(k-2)x+k^2+3>0$$
+$$\dfrac D4=(k-2)^2-(k^2+3)<0$$
+$$1-4k<0\ \Rightarrow\ k>\dfrac14$$
+$$\therefore\ 1$$`,
+k:r`항상 위 ⇔ $D<0$ (아래로 볼록)`,a:r`$1$`},
+421:{h:r`접하면 $D=0$`,
+p:r`$y=x^2+kx+2$ 와 $y=x+1$ 이 접함
+구하는 것: $k$의 값의 합`,
+d:r`① 연립 ② $D=0$`,
+s:r`$$x^2+(k-1)x+1=0$$
+$$D=(k-1)^2-4=0$$
+$$k=3\ \text{또는}\ k=-1$$
+$$\therefore\ (\text{합})=2$$`,
+k:r`접한다 ⇔ $D=0$`,a:r`⑤ $2$`},
+422:{h:r`교점의 $x$좌표가 연립한 방정식의 두 근이에요.`,
+p:r`$y=2x^2+ax+3$ 과 $y=2x+b$ 의 교점의 $x$좌표 $-1,\ 2$
+구하는 것: $b-a$`,
+d:r`① 연립 ② 합·곱`,
+s:r`$2x^2+(a-2)x+3-b=0$ 의 **실근**이 $-1,\ 2$
+$$-\dfrac{a-2}{2}=1\ \Rightarrow\ a=0$$
+$$\dfrac{3-b}{2}=-2\ \Rightarrow\ b=7$$
+$$\therefore\ b-a=7$$`,
+k:r`교점의 $x$좌표 = 방정식의 **실근**`,a:r`① $7$`},
+423:{h:r`합과 곱이 주어졌으니 근과 계수의 관계예요.`,
+p:r`$y=x^2+ax+b$ 와 $y=x-a$
+교점의 $x$좌표의 합 $4$, 곱 $-2$`,
+d:r`① 연립 ② 합·곱`,
+s:r`$$x^2+(a-1)x+a+b=0$$
+$$1-a=4\ \Rightarrow\ a=-3$$
+$$a+b=-2\ \Rightarrow\ b=1$$
+$$\therefore\ ab=-3$$`,
+k:r`연립 → 근과 계수의 관계`,a:r`$-3$`},
+424:{h:r`점 $A$의 $x$좌표를 직선에 넣기 전에, 먼저 $k$를 구해요.`,
+p:r`$y=2x^2-x-1$ 과 $y=3x+k$ 의 교점 $A,\ B$
+$A$의 $x$좌표 $3$
+구하는 것: 점 $B$의 좌표`,
+d:r`① 연립 ② 두 근의 합으로 $B$의 $x$좌표 ③ 대입`,
+s:r`$$2x^2-4x-1-k=0$$
+두 근의 합이 $2$ 이므로
+$B$의 $x$좌표는 $-1$
+$$y=2+1-1=2$$
+$$\therefore\ B(-1,\,2)$$`,
+k:r`한 근을 알면 합으로 다른 근`,a:r`$(-1,\,2)$`},
+425:{h:r`$-2,\ 3$ 은 연립한 방정식의 두 근이에요.`,
+p:r`$y=2x^2-3x+1$ 과 $y=ax+b$ 의 교점의 $x$좌표 $-2,\ 3$
+구하는 것: $a+b$`,
+d:r`① 연립 ② 합·곱`,
+s:r`$$2x^2-(a+3)x+1-b=0$$
+$$\dfrac{a+3}{2}=1\ \Rightarrow\ a=-1$$
+$$\dfrac{1-b}{2}=-6\ \Rightarrow\ b=13$$
+$$\therefore\ a+b=12$$`,
+k:r`교점의 $x$좌표 = **실근**`,a:r`③ $12$`},
+426:{h:r`$p,q$가 유리수이면 $1+\sqrt3$ 도 근이에요.`,
+p:r`$y=x^2+px+q$ 와 $y=3x-1$
+한 교점의 $x$좌표 $1-\sqrt3$, $p,q$는 유리수`,
+d:r`① 연립 ② 켤레근 ③ 합·곱`,
+s:r`$$x^2+(p-3)x+q+1=0$$
+두 근이 $1-\sqrt3,\ 1+\sqrt3$ 이므로
+$$3-p=2\ \Rightarrow\ p=1$$
+$$q+1=-2\ \Rightarrow\ q=-3$$
+$$\therefore\ p-q=4$$`,
+k:r`유리계수 → 켤레근`,a:r`$4$`},
+427:{h:r`$3-2\sqrt2$ 도 근이에요.`,
+p:r`$y=x^2-4x+5$ 와 $y=ax+b$
+한 교점의 $x$좌표 $3+2\sqrt2$, $a,b$는 유리수`,
+d:r`① 연립 ② 켤레근 ③ 합·곱`,
+s:r`$$x^2-(a+4)x+5-b=0$$
+두 근이 $3+2\sqrt2,\ 3-2\sqrt2$ 이므로
+$$a+4=6\ \Rightarrow\ a=2$$
+$$5-b=1\ \Rightarrow\ b=4$$
+$$\therefore\ a+b=6$$`,
+k:r`유리계수 → 켤레근`,a:r`$6$`},
+428:{h:r`기울기가 $1$이면 $a=1$ 이에요.`,
+p:r`$y=x^2-5x+2$ 에 접하고 기울기 $1$인 직선 $y=ax+b$
+구하는 것: $b-a$`,
+d:r`① $y=x+b$ 와 연립 ② $D=0$`,
+s:r`$a=1$
+$$x^2-6x+2-b=0$$
+$$\dfrac D4=9-(2-b)=0\ \Rightarrow\ b=-7$$
+$$\therefore\ b-a=-8$$`,
+k:r`접선 → $D=0$`,a:r`③ $-8$`},
+429:{h:r`$y=-2x+b$ 로 놓고 $D=0$`,
+p:r`$y=-x^2+2x+4$ 에 접하고 기울기 $-2$인 직선
+구하는 것: $ab$`,
+d:r`① 연립 ② $D=0$`,
+s:r`$a=-2$
+$$x^2-4x+b-4=0$$
+$$\dfrac D4=4-(b-4)=0\ \Rightarrow\ b=8$$
+$$\therefore\ ab=-16$$`,
+k:r`접선 → $D=0$`,a:r`$-16$`},
+430:{h:r`$x$축 방향으로 $k$만큼 → $x$ 대신 $x-k$`,
+p:r`$y=3x+5$ 를 $x$축 방향으로 $k$만큼 평행이동
+$y=x^2-x+12$ 에 접함`,
+d:r`① 평행이동한 식 ② 연립 ③ $D=0$`,
+s:r`$$y=3(x-k)+5$$
+$$x^2-4x+3k+7=0$$
+$$\dfrac D4=4-3k-7=0$$
+$$\therefore\ k=-1$$`,
+k:r`평행이동: $x$ → $x-k$`,a:r`② $-1$`},
+431:{h:r`평행하면 기울기가 같아요.`,
+p:r`$y=x^2+2x-3$ 에 접하고 $y=-2x+1$ 에 평행
+구하는 것: $a+b$`,
+d:r`① $a=-2$ ② 연립 후 $D=0$`,
+s:r`$a=-2$
+$$x^2+4x-3-b=0$$
+$$\dfrac D4=4+3+b=0\ \Rightarrow\ b=-7$$
+$$\therefore\ a+b=-9$$`,
+k:r`평행 → 기울기 같음`,a:r`③ $-9$`},
+432:{h:r`점 $(0,\,18)$ 을 지나는 직선은 $y=mx+18$`,
+p:r`$y=-\dfrac19x^2+2x$ 에 접하고 $(0,\,18)$ 을 지남
+기울기는 음수`,
+d:r`① $y=mx+18$ ② 연립 후 $D=0$ ③ $m<0$`,
+s:r`$$-\dfrac19x^2+2x=mx+18$$
+$$x^2+9(m-2)x+162=0$$
+$$D=81(m-2)^2-648=0$$
+$$(m-2)^2=8$$
+$$m=2\pm2\sqrt2$$
+$m<0$ 이므로
+$$m=2-2\sqrt2$$
+@G
+$$\therefore\ y=(2-2\sqrt2)x+18$$`,
+g:{h:"x",v:"y",x:[-3,24],c:[[x=>-x*x/9+2*x,-1.5,20],[x=>(2-2*Math.SQRT2)*x+18,0,21.7]],pt:[[0,18,"18"],[9,9,"(9,\\,9)"]]},
+c:r`기울기가 음수라서 $m=2+2\sqrt2$ 는 버려요.`,
+k:r`접한다 ⇔ $D=0$`,a:r`$y=(2-2\sqrt2)x+18$`},
+433:{h:r`$y=a(x-p)^2+q$ 꼴로 바꿔요.`,
+p:r`$y=x^2-4x+2$
+구하는 것: 최댓값 또는 최솟값`,
+d:r`① 표준형 ② 볼록 방향`,
+s:r`$$y=(x-2)^2-2$$
+아래로 볼록이라 꼭짓점에서 최소
+$$\therefore\ x=2\text{ 에서 최솟값 }-2$$`,
+k:r`$a>0$ 이면 최솟값, $a<0$ 이면 최댓값`,a:r`최솟값 $-2$`},
+434:{h:r`$y=a(x-p)^2+q$ 꼴로 바꿔요.`,
+p:r`$y=-x^2+12x+3$
+구하는 것: 최댓값 또는 최솟값`,
+d:r`① 표준형 ② 볼록 방향`,
+s:r`$$y=-(x-6)^2+39$$
+위로 볼록이라 꼭짓점에서 최대
+$$\therefore\ x=6\text{ 에서 최댓값 }39$$`,
+k:r`$a>0$ 이면 최솟값, $a<0$ 이면 최댓값`,a:r`최댓값 $39$`},
+435:{h:r`$y=a(x-p)^2+q$ 꼴로 바꿔요.`,
+p:r`$y=2x^2+8x-1$
+구하는 것: 최댓값 또는 최솟값`,
+d:r`① 표준형 ② 볼록 방향`,
+s:r`$$y=2(x+2)^2-9$$
+아래로 볼록이라 꼭짓점에서 최소
+$$\therefore\ x=-2\text{ 에서 최솟값 }-9$$`,
+k:r`$a>0$ 이면 최솟값, $a<0$ 이면 최댓값`,a:r`최솟값 $-9$`},
+436:{h:r`$y=a(x-p)^2+q$ 꼴로 바꿔요.`,
+p:r`$y=3x^2+6x-2$
+구하는 것: 최댓값 또는 최솟값`,
+d:r`① 표준형 ② 볼록 방향`,
+s:r`$$y=3(x+1)^2-5$$
+아래로 볼록이라 꼭짓점에서 최소
+$$\therefore\ x=-1\text{ 에서 최솟값 }-5$$`,
+k:r`$a>0$ 이면 최솟값, $a<0$ 이면 최댓값`,a:r`최솟값 $-5$`},
+437:{h:r`$y=a(x-p)^2+q$ 꼴로 바꿔요.`,
+p:r`$y=-2x^2-8x+1$
+구하는 것: 최댓값 또는 최솟값`,
+d:r`① 표준형 ② 볼록 방향`,
+s:r`$$y=-2(x+2)^2+9$$
+위로 볼록이라 꼭짓점에서 최대
+$$\therefore\ x=-2\text{ 에서 최댓값 }9$$`,
+k:r`$a>0$ 이면 최솟값, $a<0$ 이면 최댓값`,a:r`최댓값 $9$`},
+438:{h:r`꼭짓점이 범위 안에 있는지 먼저 확인해요.`,
+p:r`$f(x)=2(x+3)^2-1$
+범위 $-5\le x\le -2$
+구하는 것: 최댓값, 최솟값`,
+d:r`① 표준형 ② 꼭짓점이 범위 안인지 ③ 양 끝 비교`,
+s:r`$$f(x)=2(x+3)^2-1$$
+축 $x=-3$ 은 범위 안
+@G
+$$\therefore\ (\text{최댓값})=7,\quad(\text{최솟값})=-1$$`,
+g:{h:"x",v:"y",x:[-6.4,1],c:[[x=>2*(x+3)**2-1,-5,-2]],dash:x=>2*(x+3)**2-1,pt:[[-3,-1,"(-3,\\,-1)"],[-5,7,"(-5,\\,7)"],[-2,1,"(-2,\\,1)"]]},
+k:r`범위가 있으면 꼭짓점과 양 끝을 비교`,a:r`최댓값 $7$, 최솟값 $-1$`},
+439:{h:r`꼭짓점이 범위 안에 있는지 먼저 확인해요.`,
+p:r`$f(x)=x^2-6x+4$
+범위 $0\le x\le 4$
+구하는 것: 최댓값, 최솟값`,
+d:r`① 표준형 ② 꼭짓점이 범위 안인지 ③ 양 끝 비교`,
+s:r`$$f(x)=(x-3)^2-5$$
+축 $x=3$ 은 범위 안
+@G
+$$\therefore\ (\text{최댓값})=4,\quad(\text{최솟값})=-5$$`,
+g:{h:"x",v:"y",x:[-1.2,5.2],c:[[x=>(x-3)**2-5,0,4]],dash:x=>(x-3)**2-5,pt:[[3,-5,"(3,\\,-5)"],[0,4,"(0,\\,4)"],[4,-4,""]]},
+k:r`범위가 있으면 꼭짓점과 양 끝을 비교`,a:r`최댓값 $4$, 최솟값 $-5$`},
+440:{h:r`꼭짓점이 범위 안에 있는지 먼저 확인해요.`,
+p:r`$f(x)=x^2+2x-3$
+범위 $-1\le x\le 2$
+구하는 것: 최댓값, 최솟값`,
+d:r`① 표준형 ② 꼭짓점이 범위 안인지 ③ 양 끝 비교`,
+s:r`$$f(x)=(x+1)^2-4$$
+축 $x=-1$ 은 범위의 왼쪽 끝
+@G
+$$\therefore\ (\text{최댓값})=5,\quad(\text{최솟값})=-4$$`,
+g:{h:"x",v:"y",x:[-2.2,3.2],c:[[x=>(x+1)**2-4,-1,2]],dash:x=>(x+1)**2-4,pt:[[-1,-4,"(-1,\\,-4)"],[2,5,"(2,\\,5)"]]},
+k:r`범위가 있으면 꼭짓점과 양 끝을 비교`,a:r`최댓값 $5$, 최솟값 $-4$`},
+441:{h:r`꼭짓점이 범위 안에 있는지 먼저 확인해요.`,
+p:r`$f(x)=-x^2-x+6$
+범위 $-3\le x\le 1$
+구하는 것: 최댓값, 최솟값`,
+d:r`① 표준형 ② 꼭짓점이 범위 안인지 ③ 양 끝 비교`,
+s:r`$$f(x)=-\left(x+\dfrac12\right)^2+\dfrac{25}{4}$$
+축 $x=-\dfrac12$ 은 범위 안
+@G
+$$\therefore\ (\text{최댓값})=\dfrac{25}{4},\quad(\text{최솟값})=0$$`,
+g:{h:"x",v:"y",x:[-4.2,2.2],c:[[x=>-x*x-x+6,-3,1]],dash:x=>-x*x-x+6,pt:[[-0.5,6.25,""],[-3,0,"(-3,\\,0)"],[1,4,"(1,\\,4)"]]},
+k:r`범위가 있으면 꼭짓점과 양 끝을 비교`,a:r`최댓값 $\dfrac{25}{4}$, 최솟값 $0$`},
+442:{h:r`꼭짓점이 범위 안에 있는지 먼저 확인해요.`,
+p:r`$f(x)=-x^2+8x-3$
+범위 $1\le x\le 3$
+구하는 것: 최댓값, 최솟값`,
+d:r`① 표준형 ② 꼭짓점이 범위 안인지 ③ 양 끝 비교`,
+s:r`$$f(x)=-(x-4)^2+13$$
+축 $x=4$ 는 범위 밖
+@G
+$$\therefore\ (\text{최댓값})=12,\quad(\text{최솟값})=4$$`,
+g:{h:"x",v:"y",x:[-0.19999999999999996,4.2],c:[[x=>-x*x+8*x-3,1,3]],dash:x=>-x*x+8*x-3,pt:[[1,4,"(1,\\,4)"],[3,12,"(3,\\,12)"]]},
+k:r`범위가 있으면 꼭짓점과 양 끝을 비교`,a:r`최댓값 $12$, 최솟값 $4$`},
+443:{h:r`최솟값을 갖는 $x$가 꼭짓점의 $x$좌표예요.`,
+p:r`$y=x^2+ax+3$ 이 $x=2$ 에서 최솟값 $b$
+구하는 것: $a+b$`,
+d:r`① $y=(x-2)^2+b$ ② 계수 비교`,
+s:r`$$y=(x-2)^2+b=x^2-4x+4+b$$
+$$a=-4,\quad 4+b=3$$
+$$b=-1$$
+$$\therefore\ a+b=-5$$`,
+k:r`$x=p$ 에서 최솟값 $q$ → $y=(x-p)^2+q$`,a:r`$-5$`},
+444:{h:r`$x$절편으로 식을 먼저 세워요.`,
+p:r`$y=x^2+ax+b$ 가 $(-3,\,0),\ (2,\,0)$ 을 지남
+구하는 것: 최솟값`,
+d:r`① 인수분해 꼴 ② 축 ③ 대입`,
+s:r`$$y=(x+3)(x-2)$$
+축은 $x=-\dfrac12$
+$$y=\dfrac52\cdot\left(-\dfrac52\right)=-\dfrac{25}{4}$$`,
+k:r`축은 두 $x$절편의 한가운데`,a:r`$-\dfrac{25}{4}$`},
+445:{h:r`$x=1$ 에서 최댓값 $1$ → $y=a(x-1)^2+1$`,
+p:r`$x=1$ 에서 최댓값 $1$, $f(-1)=-7$
+구하는 것: $2a+b+c$`,
+d:r`① 표준형 ② $f(-1)$ 대입 ③ 전개`,
+s:r`$f(x)=a(x-1)^2+1$
+$$4a+1=-7\ \Rightarrow\ a=-2$$
+$$f(x)=-2x^2+4x-1$$
+$$b=4,\ c=-1$$
+$$\therefore\ 2a+b+c=-1$$`,
+k:r`최댓값·최솟값 → 꼭짓점`,a:r`$-1$`},
+446:{h:r`축 $x=3$ 이 범위 안에 있어요.`,
+p:r`$1\le x\le4$, $y=x^2-6x+k$
+$M+m=10$`,
+d:r`① 표준형 ② $M,\ m$ ③ 합`,
+s:r`$$y=(x-3)^2+k-9$$
+@G
+$m=k-9$ ($x=3$)
+$M=k-5$ ($x=1$)
+$$2k-14=10$$
+$$\therefore\ k=12$$`,
+g:{h:"x",v:"y",x:[0,5],c:[[x=>x*x-6*x+12,1,4]],dash:x=>x*x-6*x+12,pt:[[3,3,"(3,\\,k-9)"],[1,7,"(1,\\,k-5)"],[4,4,""]]},
+k:r`축에서 먼 끝이 최댓값`,a:r`$12$`},
+447:{h:r`축이 $x=2$ → $a$를 바로 구할 수 있어요.`,
+p:r`$f(x)=x^2+ax+b$ 의 축 $x=2$
+$-1\le x\le3$ 에서 최댓값 $9$`,
+d:r`① 축으로 $a$ ② 최댓값 위치 ③ $b$`,
+s:r`$$-\dfrac a2=2\ \Rightarrow\ a=-4$$
+@G
+축에서 더 먼 $x=-1$ 에서 최대
+$$f(-1)=5+b=9\ \Rightarrow\ b=4$$
+$$\therefore\ a+b=0$$`,
+g:{h:"x",v:"y",x:[-2,5],c:[[x=>(x-2)**2,-1,3]],dash:x=>(x-2)**2,pt:[[-1,9,"(-1,\\,9)"],[3,1,""]]},
+k:r`아래로 볼록 → 축에서 먼 곳이 최대`,a:r`③ $0$`},
+448:{h:r`표준형으로 바꾸면 최댓값이 보여요.`,
+p:r`$y=-2x^2+12x+k-3$ 의 최댓값 $3$`,
+d:r`① 표준형 ② 최댓값 비교`,
+s:r`$$y=-2(x-3)^2+k+15$$
+$$k+15=3$$
+$$\therefore\ k=-12$$`,
+k:r`꼭짓점의 $y$좌표가 최댓값`,a:r`⑤ $-12$`},
+449:{h:r`최솟값이 있으려면 $m>0$ 이어야 해요.`,
+p:r`$y=mx^2-4mx+1$ 의 최솟값 $-3$`,
+d:r`① $m>0$ 확인 ② 표준형 ③ 비교`,
+s:r`$$y=m(x-2)^2+1-4m$$
+$$1-4m=-3$$
+$$\therefore\ m=1$$`,
+c:r`$m>0$ 일 때만 최솟값이 있어요.`,
+k:r`최솟값 → 아래로 볼록`,a:r`④ $1$`},
+450:{h:r`축과 최솟값을 알면 표준형으로 놓아요.`,
+p:r`(가) 점 $(-1,\,1)$ 을 지남
+(나) 축 $x=1$
+(다) 최솟값 $-3$`,
+d:r`① $f(x)=a(x-1)^2-3$ ② 점 대입 ③ $f(2)$`,
+s:r`$f(x)=a(x-1)^2-3$
+$$f(-1)=4a-3=1\ \Rightarrow\ a=1$$
+$$\therefore\ f(2)=1-3=-2$$`,
+k:r`축 + 최솟값 → 꼭짓점`,a:r`① $-2$`},
+451:{h:r`$x^2-2x=t$ 로 치환해요. $t$의 범위를 꼭 구해요.`,
+p:r`$y=(x^2-2x)^2+4(x^2-2x)-3$
+구하는 것: 최솟값`,
+d:r`① $t$로 치환 ② $t$의 범위 ③ 최솟값`,
+s:r`$x^2-2x=t$ 로 놓으면
+$$t=(x-1)^2-1\ge-1$$
+$$y=t^2+4t-3=(t+2)^2-7$$
+@G
+축 $t=-2$ 는 범위 밖
+$t=-1$ 에서 최소
+$$\therefore\ -6$$`,
+g:{h:"t",v:"y",x:[-4.5,1.5],c:[[t=>(t+2)**2-7,-1,.8]],dash:t=>(t+2)**2-7,pt:[[-1,-6,"(-1,\\,-6)"],[-2,-7,"",1]]},
+c:r`$t\ge-1$ 이라서 꼭짓점의 값 $-7$ 은 답이 아니에요.`,
+k:r`$x$의 범위 → $t$의 범위 → $y$의 최대·최소`,a:r`$-6$`},
+452:{h:r`$2x-1=t$ 로 놓고 $t$의 범위를 구해요.`,
+p:r`$1\le x\le4$
+$y=(2x-1)^2-4(2x-1)+5$
+구하는 것: $M-m$`,
+d:r`① $t$로 치환 ② $t$의 범위 ③ 최대·최소`,
+s:r`$2x-1=t$ 로 놓으면
+$$1\le t\le7$$
+$$y=t^2-4t+5=(t-2)^2+1$$
+@G
+$m=1$ ($t=2$)
+$M=26$ ($t=7$)
+$$\therefore\ M-m=25$$`,
+g:{h:"t",v:"y",x:[-.8,8.5],c:[[t=>(t-2)**2+1,1,7]],pt:[[2,1,"(2,\\,1)"],[7,26,"(7,\\,26)"],[1,2,""]]},
+k:r`$x$의 범위 → $t$의 범위 → $y$의 최대·최소`,a:r`② $25$`},
+453:{h:r`$x^2+2x=t$ 로 치환해요.`,
+p:r`$y=-2(x^2+2x-1)^2+6(x^2+2x)+k$
+최댓값 $10$`,
+d:r`① $t$로 치환 ② $t$의 범위 ③ 최댓값`,
+s:r`$x^2+2x=t$ 로 놓으면
+$$t=(x+1)^2-1\ge-1$$
+$$y=-2(t-1)^2+6t+k$$
+$$=-2t^2+10t-2+k$$
+$$=-2\left(t-\dfrac52\right)^2+k+\dfrac{21}{2}$$
+$t=\dfrac52$ 는 범위 안이므로
+$$k+\dfrac{21}{2}=10$$
+$$\therefore\ k=-\dfrac12$$`,
+k:r`$x$의 범위 → $t$의 범위 → $y$의 최대·최소`,a:r`$-\dfrac12$`},
+454:{h:r`$x^2-2x+3=t$ 로 놓고, $-1\le x\le2$ 에서 $t$의 범위를 구해요.`,
+p:r`$-1\le x\le2$
+$y=(x^2-2x+3)^2-2(x^2-2x+3)-4$
+구하는 것: 최댓값 $+$ 최솟값`,
+d:r`① $t$로 치환 ② $t$의 범위 ③ 최대·최소`,
+s:r`$x^2-2x+3=t$ 로 놓으면
+$$t=(x-1)^2+2$$
+$$2\le t\le6$$
+$$y=t^2-2t-4=(t-1)^2-5$$
+@G
+$t=2$ 에서 최솟값 $-4$
+$t=6$ 에서 최댓값 $20$
+$$\therefore\ 20+(-4)=16$$`,
+g:{h:"t",v:"y",x:[-1.5,7.5],c:[[t=>(t-1)**2-5,2,6]],dash:t=>(t-1)**2-5,pt:[[2,-4,"(2,\\,-4)"],[6,20,"(6,\\,20)"]]},
+k:r`$x$의 범위 → $t$의 범위 → $y$의 최대·최소`,a:r`② $16$`},
+455:{h:r`$x$끼리, $y$끼리 완전제곱식을 만들어요.`,
+p:r`$x,y$는 실수
+$2x^2-4x+y^2+6y+16$ 의 최솟값`,
+d:r`① 완전제곱식 두 개 ② (실수)$^2\ge0$`,
+s:r`$$2(x-1)^2+(y+3)^2+5$$
+$x=1,\ y=-3$ 일 때 최소
+$$\therefore\ 5$$`,
+k:r`(실수)$^2\ge0$`,a:r`⑤ $5$`},
+456:{h:r`$-(x-5)^2-y^2+\square$ 꼴을 만들어요.`,
+p:r`$-x^2-y^2+10x-10$ 이 $x=\alpha,\ y=\beta$ 에서 최댓값 $\gamma$`,
+d:r`① 완전제곱식 ② 최대가 되는 값`,
+s:r`$$-(x-5)^2-y^2+15$$
+$$\alpha=5,\ \beta=0,\ \gamma=15$$
+$$\therefore\ \alpha+\beta+\gamma=20$$`,
+k:r`$-$(실수)$^2\le0$`,a:r`⑤ $20$`},
+457:{h:r`축 $x=4$ 에 대칭이에요. $A(4-t,\,0)$ 으로 놓아요.`,
+p:r`직사각형 $ABCD$
+$A,B$는 $x$축 위, $C,D$는 $y=-x^2+8x$ 위
+구하는 것: 둘레의 최댓값`,
+d:r`① 가로·세로를 $t$로 ② 둘레 ③ 완전제곱식`,
+s:r`$A(4-t,\,0),\ B(4+t,\,0)\ (0<t<4)$
+@G
+$$\overline{AB}=2t,\quad\overline{BC}=16-t^2$$
+$$(\text{둘레})=2(2t+16-t^2)$$
+$$=-2(t-1)^2+34$$
+$$\therefore\ 34$$`,
+g:{h:"x",v:"y",x:[-1,9],c:[[x=>-x*x+8*x,-.3,8.3],[x=>12,2,6]],xl:[[2,"4-t",12],[6,"4+t",12]],pt:[[2,12,"\\mathrm{D}"],[6,12,"\\mathrm{C}"]]},
+k:r`대칭축에서 양쪽으로 $t$만큼`,a:r`$34$`},
+458:{h:r`점 $C$의 $x$좌표를 $t$로 놓아요.`,
+p:r`직사각형 $ABCD$
+$C,D$는 $y=-x^2+3$ 위, $C$는 제$1$사분면
+구하는 것: 둘레의 최댓값`,
+d:r`① $C$의 좌표 ② 둘레 ③ 완전제곱식`,
+s:r`$C(t,\,3-t^2)\ (0<t<\sqrt3)$
+@G
+$$\overline{AB}=2t,\quad\overline{BC}=3-t^2$$
+$$(\text{둘레})=2(2t+3-t^2)$$
+$$=-2(t-1)^2+8$$
+$$\therefore\ 8$$`,
+g:{h:"x",v:"y",x:[-2.5,2.5],c:[[x=>-x*x+3,-1.9,1.9],[x=>2,-1,1]],xl:[[-1,"-t",2],[1,"t",2]],pt:[[-1,2,"\\mathrm{D}"],[1,2,"\\mathrm{C}"]]},
+k:r`대칭인 도형 → 반쪽을 $t$로`,a:r`② $8$`},
+459:{h:r`작은 직각삼각형이 큰 삼각형과 닮음(∽)이에요.`,
+p:r`밑변 $20$, 높이 $10$ 인 직각삼각형 안의 직사각형
+구하는 것: 넓이의 최댓값`,
+d:r`① 가로·세로를 $t$로 (닮음) ② 넓이 ③ 완전제곱식`,
+s:r`꼭짓점을 그림처럼 놓아요.
+$\overline{AE}=t$ 라 하면
+$\triangle AED$ ∽ $\triangle ABC$ 이므로
+$$\overline{ED}=2t,\quad\overline{EB}=10-t$$
+@F
+$$S=2t(10-t)\quad(0<t<10)$$
+$$=-2(t-5)^2+50$$
+$$\therefore\ 50$$`,
+f:{pts:{A:[0,10],B:[0,0],C:[20,0],D:[10,5],E:[0,5],F:[10,0]},lines:["AB","BC","CA","ED","DF"],fill:"EBFD",right:["ABC","DEB","DFC"],len:[["A","E","t"],["E","B","10-t"],["E","D","2t"]]},
+k:r`가로·세로를 분수 없이 $t$로`,a:r`③ $50\,\mathrm{m}^2$`},
+460:{h:r`$\triangle DFC$ ∽ $\triangle ABC$ (닮음)을 이용해요.`,
+p:r`$\overline{AB}=20$, $\overline{BC}=10$
+직사각형 $DEBF$ 의 넓이가 최대
+구하는 것: 둘레`,
+d:r`① 가로·세로를 $t$로 (닮음) ② 넓이 최대 ③ 둘레`,
+s:r`$\overline{FC}=t$ 라 하면
+$\triangle DFC$ ∽ $\triangle ABC$ 이므로
+$$\overline{DF}=2t,\quad\overline{BF}=10-t$$
+@F
+$$S=2t(10-t)\quad(0<t<10)$$
+$$=-2(t-5)^2+50$$
+$t=5$ 일 때 가로 $5$, 세로 $10$
+$$\therefore\ (\text{둘레})=30$$`,
+f:{pts:{A:[0,20],B:[0,0],C:[10,0],D:[5,10],E:[0,10],F:[5,0]},lines:["AB","BC","CA","ED","DF"],fill:"EBFD",right:["ABC","DEB","DFC"],len:[["F","C","t"],["D","F","2t"],["B","F","10-t"]]},
+k:r`가로·세로를 분수 없이 $t$로`,a:r`$30$`},
+};
+{
+// K반 상세 풀이 덮어쓰기용 도우미
+const rw=(n,s,o)=>Object.assign(Q[n],{s},o||{});
+const tx=v=>{for(let d=1;d<=24;d++){const m=v*d;if(Math.abs(m-Math.round(m))<1e-9){const a=Math.abs(Math.round(m)),g=v<0?"-":"";return d==1?g+a:g+"\\dfrac{"+a+"}{"+d+"}"}}return String(v)};
+const P=(x,y,l)=>[x,y,l===undefined?"("+tx(x)+",\\,"+tx(y)+")":l];
+const G=(view,c,pt,o)=>Object.assign({h:"x",v:"y",x:view,c,pt:pt||[]},o||{});
+// 범위가 있는 그래프: 범위 안은 실선, 밖은 점선
+const RG=(f,a,b,view,pt,o)=>G(view,[[f,a,b]],pt,Object.assign({dash:f},o||{}));
+rw(339,r`$x$가 있는 항은 왼쪽, 나머지는 오른쪽으로 보내요.
+$$(a^2-4)x=2-a$$
+양쪽을 인수분해하면
+$$(a-2)(a+2)x=-(a-2)$$
+$x$의 계수가 $0$이 아니면 나눌 수 있어서 해가 하나예요.
+그러니 계수가 $0$인 $a=2$ 와 $a=-2$ 를 따로 확인해요.
+(i) $a=2$ 일 때
+$$0\cdot x=0$$
+어떤 $x$를 넣어도 성립 → **해가 무수히 많다**
+$$\therefore\ m=2$$
+(ii) $a=-2$ 일 때
+$$0\cdot x=4$$
+어떤 $x$를 넣어도 성립 안 함 → **해가 없다**
+$$\therefore\ n=-2$$
+$$\therefore\ m-n=2-(-2)=4$$`);
+rw(340,r`괄호를 풀면
+$$4kx-4k=x+2$$
+$x$항은 왼쪽, 상수항은 오른쪽으로 보내면
+$$4kx-x=4k+2$$
+$$(4k-1)x=4k+2$$
+해가 없으려면 $0\cdot x=$ ($0$이 아닌 수) 꼴이어야 해요.
+(좌변) $x$의 계수가 $0$
+$$4k-1=0\ \Rightarrow\ k=\dfrac14$$
+(우변) $0$이 아닌지 확인
+$$4k+2=4\cdot\dfrac14+2=3\ne0$$
+$$\therefore\ k=\dfrac14$$`);
+rw(341,r`(1) 절댓값이 $5$ → 안의 값은 $5$ 또는 $-5$
+$$x-2=5\ \text{또는}\ x-2=-5$$
+$$\therefore\ x=7\ \text{또는}\ x=-3$$
+(2) 절댓값 안 $x-4=0$ 이 되는 $x=4$ 가 경계
+(i) $x\ge4$ 일 때
+$|x-4|=x-4$ 이므로
+$$x-4=x+2\ \Rightarrow\ -4=2$$
+말이 안 되므로 해가 없다.
+(ii) $x<4$ 일 때
+$|x-4|=-(x-4)$ 이므로
+$$-x+4=x+2\ \Rightarrow\ x=1$$
+$x<4$ 에 맞으므로
+$$\therefore\ x=1$$
+(3) 경계는 $x=-1$ 과 $x=0$
+(i) $x<-1$ 일 때
+$$-(x+1)-x=2\ \Rightarrow\ x=-\dfrac32$$
+범위에 맞다.
+(ii) $-1\le x<0$ 일 때
+$$(x+1)-x=2\ \Rightarrow\ 1=2$$
+해가 없다.
+(iii) $x\ge0$ 일 때
+$$(x+1)+x=2\ \Rightarrow\ x=\dfrac12$$
+범위에 맞다.
+$$\therefore\ x=-\dfrac32\ \text{또는}\ x=\dfrac12$$
+(4) 양쪽이 모두 절댓값 → $x-1=\pm3x$
+$$x-1=3x\ \Rightarrow\ x=-\dfrac12$$
+$$x-1=-3x\ \Rightarrow\ x=\dfrac14$$`);
+rw(342,r`절댓값 안이 $0$이 되는 값이 경계예요.
+$$2x-6=0\ \Rightarrow\ x=3$$
+$$x+1=0\ \Rightarrow\ x=-1$$
+작은 쪽부터 세 범위로 나눠요.
+① $x<-1$ 일 때 (안의 값이 둘 다 음수)
+$$-(2x-6)-(x+1)=2x+1$$
+$$-3x+5=2x+1\ \Rightarrow\ x=\dfrac45$$
+$x<-1$ 에 맞지 않으므로 버린다.
+② $-1\le x<3$ 일 때 ($2x-6$ 만 음수)
+$$-(2x-6)+(x+1)=2x+1$$
+$$-x+7=2x+1\ \Rightarrow\ x=2$$
+범위에 맞다.
+③ $x\ge3$ 일 때 (둘 다 $0$ 이상)
+$$(2x-6)+(x+1)=2x+1$$
+$$3x-5=2x+1\ \Rightarrow\ x=6$$
+범위에 맞다.
+$$\therefore\ x=2\ \text{또는}\ x=6$$`);
+rw(343,r`(1) 경계는 $x=1$ 과 $x=5$
+① $x<1$ 일 때
+$$-(x-1)-(x-5)=x$$
+$$-2x+6=x\ \Rightarrow\ x=2$$
+$x<1$ 이 아니므로 버린다.
+② $1\le x<5$ 일 때
+$$(x-1)-(x-5)=x\ \Rightarrow\ x=4$$
+범위에 맞다.
+③ $x\ge5$ 일 때
+$$(x-1)+(x-5)=x\ \Rightarrow\ x=6$$
+범위에 맞다.
+$$\therefore\ x=4\ \text{또는}\ x=6$$
+(2) 경계는 $x=-3$ 과 $x=3$
+① $x<-3$ 일 때
+$$-(x+3)+2(x-3)=-1$$
+$$x-9=-1\ \Rightarrow\ x=8$$
+$x<-3$ 이 아니므로 버린다.
+② $-3\le x<3$ 일 때
+$$(x+3)+2(x-3)=-1$$
+$$3x-3=-1\ \Rightarrow\ x=\dfrac23$$
+범위에 맞다.
+③ $x\ge3$ 일 때
+$$(x+3)-2(x-3)=-1$$
+$$-x+9=-1\ \Rightarrow\ x=10$$
+범위에 맞다.
+$$\therefore\ x=\dfrac23\ \text{또는}\ x=10$$`);
+rw(344,r`(1) $x^2=|x|^2$ 이므로 $|x|=t$ 로 놓으면
+$t$는 절댓값이라 $t\ge0$
+$$t^2+2t-3=0$$
+$$(t+3)(t-1)=0$$
+$t\ge0$ 이므로 $t=1$
+$$|x|=1$$
+$$\therefore\ x=\pm1$$
+(2) 절댓값 안 $3x-2=0$ → 경계는 $x=\dfrac23$
+(i) $x\ge\dfrac23$ 일 때
+$$x^2+(3x-2)-2=0$$
+$$x^2+3x-4=0$$
+$$(x+4)(x-1)=0$$
+$x\ge\dfrac23$ 이므로 $x=1$
+(ii) $x<\dfrac23$ 일 때
+$$x^2-(3x-2)-2=0$$
+$$x^2-3x=0$$
+$$x(x-3)=0$$
+$x<\dfrac23$ 이므로 $x=0$
+$$\therefore\ x=0\ \text{또는}\ x=1$$`);
+rw(345,r`한 근이 $2$ → $x=2$ 를 넣으면 식이 성립해요.
+$$2^2-5\cdot2+a=0$$
+$$4-10+a=0$$
+$$\therefore\ a=6$$`);
+rw(346,r`$x$의 계수가 짝수 $2=2\times1$ → $b'=1$
+짝수 근의 공식
+$$x=\dfrac{-b'\pm\sqrt{b'^2-ac}}{a}$$
+$a=1,\ b'=1,\ c=5$ 를 넣으면
+$$x=-1\pm\sqrt{1-5}$$
+$$=-1\pm\sqrt{-4}$$
+$\sqrt{-4}=2i$ 이므로
+$$\therefore\ x=-1\pm2i$$`);
+rw(347,r`$a=1,\ b=-7,\ c=2$
+근의 공식에 넣어요.
+$$x=\dfrac{-(-7)\pm\sqrt{(-7)^2-4\cdot1\cdot2}}{2\cdot1}$$
+$$=\dfrac{7\pm\sqrt{49-8}}{2}=\dfrac{7\pm\sqrt{41}}{2}$$
+$\dfrac{m\pm\sqrt n}{2}$ 와 비교하면
+$$m=7,\quad n=41$$
+$$\therefore\ m+n=48$$`);
+rw(348,r`허근 ⇔ $D<0$
+ㄱ. $D=1^2-4\cdot1\cdot3=-11<0$ → 허근
+ㄴ. $D=1^2-4\cdot3\cdot1=-11<0$ → 허근
+ㄷ. $\dfrac D4=2^2-1\cdot(-1)=5>0$ → 서로 다른 두 실근
+ㄹ. $\dfrac D4=(-4)^2-1\cdot16=0$ → 중근
+$$\therefore\ \text{ㄱ, ㄴ}$$`);
+rw(349,r`실근 ⇔ $D\ge0$ (서로 다른 두 실근 또는 중근)
+ㄱ. $D=(-3)^2-4\cdot1\cdot5=-11<0$ → 허근
+ㄴ. $\dfrac D4=2^2-1\cdot(-1)=5>0$ → 실근
+ㄷ. $\dfrac D4=(-2)^2-2\cdot3=-2<0$ → 허근
+ㄹ. $D=(-1)^2-4\cdot3\cdot(-1)=13>0$ → 실근
+$$\therefore\ \text{ㄴ, ㄹ}$$`);
+rw(350,r`중근 ⇔ $D=0$
+$$D=(k-1)^2-4\cdot1\cdot1=0$$
+$$(k-1)^2=4$$
+$$k-1=2\ \text{또는}\ k-1=-2$$
+$$k=3\ \text{또는}\ k=-1$$
+$k$는 양의 실수이므로
+$$\therefore\ k=3$$`);
+rw(351,r`① 중근이므로 $D=0$
+$$D=(2k+m)^2-4(k^2+nk+n-1)=0$$
+전개하면
+$$4k^2+4mk+m^2-4k^2-4nk-4n+4=0$$
+② $k$에 대해 정리
+$$4(m-n)k+(m^2-4n+4)=0$$
+③ $k$에 관계없이 성립 → $k$에 대한 항등식
+$$4(m-n)=0,\quad m^2-4n+4=0$$
+$m=n$ 을 뒤 식에 넣으면
+$$m^2-4m+4=0\ \Rightarrow\ (m-2)^2=0$$
+$$m=2,\ n=2$$
+$$\therefore\ mn=4$$`,{h:r`먼저 중근 조건 $D=0$ 을 써요.
+그 다음 $k$ 에 관계없이 성립 → $k$ 에 대한 항등식`});
+rw(352,r`① 중근이므로 $\dfrac D4=0$
+$$\dfrac D4=(k+a)^2-(k^2+bk+a^2-b+4)=0$$
+전개하면
+$$k^2+2ak+a^2-k^2-bk-a^2+b-4=0$$
+② $k$에 대해 정리
+$$(2a-b)k+(b-4)=0$$
+③ $k$에 관계없이 성립 → $k$에 대한 항등식
+$$2a-b=0,\quad b-4=0$$
+$$b=4,\ a=2$$
+$$\therefore\ a+b=6$$`,{h:r`먼저 중근 조건 $\dfrac D4=0$ 을 써요.
+그 다음 $k$ 에 관계없이 성립 → $k$ 에 대한 항등식`});
+rw(353,r`'이차방정식'이므로 $x^2$의 계수는 $0$이 아니에요.
+$$k\ne0$$
+실근을 갖지 않는다 ⇔ 허근 ⇔ $\dfrac D4<0$
+$$\dfrac D4=(-2)^2-k\cdot3<0$$
+$$4-3k<0\ \Rightarrow\ k>\dfrac43$$
+$\dfrac43=1.33\cdots$ 보다 큰 정수는 $2,\ 3,\ \cdots$
+$$\therefore\ (\text{정수 }k\text{의 최솟값})=2$$`);
+rw(354,r`'이차방정식'이므로
+$$k-1\ne0\ \Rightarrow\ k\ne1$$
+실근 ⇔ $D\ge0$
+$$D=1^2-4(k-1)\cdot1\ge0$$
+$$5-4k\ge0\ \Rightarrow\ k\le\dfrac54$$
+두 조건을 합치면
+$$k\le\dfrac54,\quad k\ne1$$
+보기 중 이 조건에 안 맞는 값을 찾으면
+$$\therefore\ \text{옳지 않은 것은 }2$$`);
+rw(355,r`이차식이 완전제곱식 ⇔ $\dfrac D4=0$
+$x$의 계수가 $2(b+c)$ 이므로 $b'=b+c$
+$$\dfrac D4=(b+c)^2-(a+c)^2=0$$
+$$(b+c)^2=(a+c)^2$$
+$a,b,c$는 변의 길이라 모두 양수
+$$b+c>0,\quad a+c>0$$
+양수끼리 제곱이 같으면 원래 값도 같아요.
+$$b+c=a+c$$
+$$\therefore\ a=b$$
+두 변의 길이가 같은 이등변삼각형`);
+rw(356,r`① 괄호를 풀고 $x$에 대해 정리
+$$b+bx^2+2ax+c-cx^2$$
+$$=(b-c)x^2+2ax+(b+c)$$
+완전제곱식인 '이차식'이므로 $b\ne c$
+② 완전제곱식 ⇔ $\dfrac D4=0$
+$$\dfrac D4=a^2-(b-c)(b+c)=0$$
+합차 공식 $(b-c)(b+c)=b^2-c^2$
+$$a^2-b^2+c^2=0$$
+③
+$$\therefore\ b^2=a^2+c^2$$
+가장 긴 변이 $b$인 직각삼각형
+($b$의 대각이 $90^\circ$)`);
+rw(357,r`$ax^2+bx+c=0$ 에서
+$$(\text{합})=-\dfrac ba,\quad(\text{곱})=\dfrac ca$$
+$x^2-3x-4=0$ 은 $a=1,\ b=-3,\ c=-4$
+1) (합) $=-\dfrac{-3}{1}=3$
+2) (곱) $=\dfrac{-4}{1}=-4$`);
+rw(358,r`$ax^2+bx+c=0$ 에서
+$$(\text{합})=-\dfrac ba,\quad(\text{곱})=\dfrac ca$$
+$3x^2+3x+1=0$ 은 $a=3,\ b=3,\ c=1$
+1) (합) $=-\dfrac33=-1$
+2) (곱) $=\dfrac13$`);
+rw(359,r`$2x^2-6x+5=0$ 은 $a=2,\ b=-6,\ c=5$
+1) (합) $=-\dfrac ba=-\dfrac{-6}{2}=3$
+2) (곱) $=\dfrac ca=\dfrac52$`);
+rw(360,r`먼저 합과 곱
+1) $\alpha+\beta=4$
+2) $\alpha\beta=5$
+3) $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta$
+$$=16-10=6$$
+4) 통분해요.
+$$\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac45$$
+5) 전개해요.
+$$(\alpha+1)(\beta+1)=\alpha\beta+(\alpha+\beta)+1$$
+$$=5+4+1=10$$
+6) $(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$
+$$=16-20=-4$$
+7) 통분하면 분자는 3)의 값
+$$\dfrac\beta\alpha+\dfrac\alpha\beta=\dfrac{\alpha^2+\beta^2}{\alpha\beta}=\dfrac65$$
+8) $\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)$
+$$=64-3\cdot5\cdot4=4$$`);
+rw(361,r`두 근의 비가 $1:4$ → 두 근을 $k$ 와 $4k$ 라 하면
+(합) $k+4k=5(m-1)$
+$$5k=5(m-1)\ \Rightarrow\ k=m-1$$
+(곱) $k\cdot4k=-16m$
+$$4k^2=-16m$$
+$k=m-1$ 을 넣어 한 문자로 정리
+$$4(m-1)^2=-16m$$
+양변을 $4$로 나누면
+$$m^2-2m+1=-4m$$
+$$m^2+2m+1=0$$
+$$(m+1)^2=0$$
+$$\therefore\ m=-1$$`);
+rw(362,r`두 근의 비가 $2:3$ → 두 근을 $2k$ 와 $3k$ 라 하면
+(합) $2k+3k=\dfrac{15}{2}$
+$$5k=\dfrac{15}{2}\ \Rightarrow\ k=\dfrac32$$
+두 근은
+$$2k=3,\quad3k=\dfrac92$$
+(곱) $2k\cdot3k=\dfrac m2$
+$$\dfrac m2=3\cdot\dfrac92=\dfrac{27}{2}$$
+$$\therefore\ m=27$$`);
+rw(363,r`두 근의 비가 $1:2$ → 두 근을 $k$ 와 $2k$ 라 하면
+(합) $k+2k=m+2$
+$$3k=m+2\ \Rightarrow\ m=3k-2$$
+(곱) $k\cdot2k=2m$
+$$2k^2=2m\ \Rightarrow\ m=k^2$$
+두 식의 $m$이 같으므로
+$$k^2=3k-2$$
+$$k^2-3k+2=0$$
+$$(k-1)(k-2)=0$$
+$k=1$ 이면 $m=1$
+$k=2$ 이면 $m=4$
+$$\therefore\ m=1\ \text{또는}\ m=4$$`);
+rw(364,r`두 근을 $\alpha$ 와 $\beta$ 라 하면
+$$\alpha+\beta=m-1,\quad\alpha\beta=8$$
+두 근의 차가 $2$
+$$(\alpha-\beta)^2=2^2=4$$
+곱셈공식 변형
+$$(\alpha-\beta)^2=(\alpha+\beta)^2-4\alpha\beta$$
+$$(m-1)^2-32=4$$
+$$(m-1)^2=36$$
+$$m-1=\pm6$$
+$$\therefore\ m=7\ \text{또는}\ m=-5$$`);
+rw(365,r`두 근을 $\alpha$ 와 $\beta$ 라 하면
+$$\alpha+\beta=m-2,\quad\alpha\beta=6$$
+두 근의 차가 $1$
+$$(\alpha-\beta)^2=1$$
+$$(\alpha+\beta)^2-4\alpha\beta=1$$
+$$(m-2)^2-24=1$$
+$$(m-2)^2=25$$
+$$m-2=\pm5$$
+$$\therefore\ m=7\ \text{또는}\ m=-3$$`);
+rw(366,r`두 근을 $\alpha$ 와 $\beta$ 라 하면
+$$\alpha+\beta=2m+1,\quad\alpha\beta=3m$$
+두 근의 차가 $1$
+$$(\alpha-\beta)^2=1$$
+$$(\alpha+\beta)^2-4\alpha\beta=1$$
+$$(2m+1)^2-12m=1$$
+$$4m^2+4m+1-12m=1$$
+$$4m^2-8m=0$$
+$$4m(m-2)=0$$
+$$\therefore\ m=0\ \text{또는}\ m=2$$`);
+rw(367,r`원래 방정식에서
+$$\alpha+\beta=3,\quad\alpha\beta=5$$
+새 방정식은 $x^2-(\text{새 합})x+(\text{새 곱})=0$
+1) 새 합 $2(\alpha+\beta)=6$
+새 곱 $4\alpha\beta=20$
+$$x^2-6x+20=0$$
+2) 새 합 $(\alpha+\beta)+2=5$
+새 곱 $\alpha\beta+(\alpha+\beta)+1=9$
+$$x^2-5x+9=0$$
+3) 새 합 $2(\alpha+\beta)-2=4$
+새 곱 $4\alpha\beta-2(\alpha+\beta)+1=15$
+$$x^2-4x+15=0$$
+4) 원래의 합 $3$ 과 곱 $5$ 가 새 두 근
+새 합 $8$
+새 곱 $15$
+$$x^2-8x+15=0$$
+5) 새 합 $\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac35$
+새 곱 $\dfrac1{\alpha\beta}=\dfrac15$
+$$x^2-\dfrac35x+\dfrac15=0$$
+6) 새 합 $\alpha^2+\beta^2=9-10=-1$
+새 곱 $(\alpha\beta)^2=25$
+$$x^2+x+25=0$$
+7) 새 합 $\dfrac\beta\alpha+\dfrac\alpha\beta=\dfrac{\alpha^2+\beta^2}{\alpha\beta}=-\dfrac15$
+새 곱 $\dfrac\beta\alpha\cdot\dfrac\alpha\beta=1$
+$$x^2+\dfrac15x+1=0$$`);
+const conj=(n,root,other,sum,prod,a,b,why)=>rw(n,r`1) 계수가 ${why}이므로
+켤레근도 근이에요.
+한 근이 $${root}$ 이면 다른 한 근은
+$$x=${other}$$
+2) 근과 계수의 관계
+(합) $(${root})+(${other})=${sum}$
+$$-a=${sum}\ \Rightarrow\ a=${a}$$
+(곱) $(${root})(${other})=${prod}$
+$$\therefore\ a=${a},\ b=${b}$$`);
+conj(368,r`2+\sqrt3`,r`2-\sqrt3`,"4",r`4-3=1`,"-4","1","유리수");
+conj(369,r`1+\sqrt2`,r`1-\sqrt2`,"2",r`1-2=-1`,"-2","-1","유리수");
+conj(370,r`1+2i`,r`1-2i`,"2",r`1-4i^2=5`,"-2","5","유리수(곧 실수)");
+conj(371,r`2+\sqrt3\,i`,r`2-\sqrt3\,i`,"4",r`4-3i^2=7`,"-4","7","유리수(곧 실수)");
+conj(372,r`3+\sqrt2\,i`,r`3-\sqrt2\,i`,"6",r`9-2i^2=11`,"-6","11","유리수(곧 실수)");
+Q[368].k=Q[369].k=r`**유리수 계수** → $p+q\sqrt m$ 의 켤레 $p-q\sqrt m$ 도 근`;
+Q[370].k=Q[371].k=Q[372].k=r`**실수 계수** → $p+qi$ 의 켤레 $p-qi$ 도 근`;
+rw(373,r`근과 계수의 관계
+$$\alpha+\beta=-\dfrac21=-2,\quad\alpha\beta=\dfrac{-1}{1}=-1$$
+구하는 식에 그대로 넣어요.
+$$\alpha+\beta-\alpha\beta=(-2)-(-1)$$
+$$=-2+1$$
+$$\therefore\ -1$$`);
+rw(374,r`근과 계수의 관계
+$$\alpha+\beta=-2,\quad\alpha\beta=2$$
+세제곱의 합 변형
+$$\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)$$
+$$=(-2)^3-3\cdot2\cdot(-2)$$
+$$=-8+12$$
+$$\therefore\ 4$$`);
+rw(375,r`두 방정식은 따로따로!
+$x^2-12x+6=0$ 의 두 근 $a,b$ → **곱**만 필요
+$$ab=\dfrac61=6$$
+$6x^2-12x+1=0$ 의 두 근 $c,d$ → **합**만 필요
+$$c+d=-\dfrac{-12}{6}=2$$
+$$\therefore\ ab+c+d=6+2=8$$`);
+rw(376,r`근과 계수의 관계
+$$\alpha+\beta=\dfrac23,\quad\alpha\beta=\dfrac43$$
+구하는 식을 전개하면
+$$(\alpha+1)(\beta+1)=\alpha\beta+\alpha+\beta+1$$
+$$=\dfrac43+\dfrac23+1$$
+$$=2+1$$
+$$\therefore\ 3$$`);
+rw(377,r`① 원래 방정식에서
+$$\alpha+\beta=2,\quad\alpha\beta=3$$
+② 새 두 근은 $\alpha+\beta=2$ 와 $\alpha\beta=3$
+(새 합) $2+3=5$
+(새 곱) $2\times3=6$
+③ $x^2$의 계수가 $2$ 이므로
+$$2(x^2-5x+6)=0$$
+$$2x^2-10x+12=0$$
+$$\therefore\ (\text{일차항의 계수})=-10$$`);
+rw(378,r`① 원래 방정식에서
+$$\alpha+\beta=\dfrac32,\quad\alpha\beta=\dfrac12$$
+② 새 두 근은 $\dfrac32$ 과 $\dfrac12$
+(새 합) $\dfrac32+\dfrac12=2$
+(새 곱) $\dfrac32\times\dfrac12=\dfrac34$
+③ $x^2$의 계수가 $4$ 이므로
+$$4\left(x^2-2x+\dfrac34\right)=0$$
+괄호 안의 모든 항에 $4$를 곱하면
+$$\therefore\ 4x^2-8x+3=0$$`);
+rw(379,r`① 원래 방정식에서
+$$\alpha+\beta=\dfrac12,\quad\alpha\beta=\dfrac32$$
+② 새 근 $\dfrac1\alpha$ 과 $\dfrac1\beta$ 의 합과 곱
+$$\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}=\dfrac13$$
+$$\dfrac1\alpha\cdot\dfrac1\beta=\dfrac1{\alpha\beta}=\dfrac23$$
+③ 방정식 세우기
+$$x^2-\dfrac13x+\dfrac23=0$$
+양변에 $3$을 곱하면
+$$\therefore\ 3x^2-x+2=0$$`);
+rw(380,r`원래 방정식 $2x^2-3x+5=0$
+근이 $\dfrac1\alpha$ 과 $\dfrac1\beta$ (역수) 이면
+계수의 순서를 거꾸로 써요.
+$$5x^2-3x+2=0$$
+이차항의 계수가 $5$ 이므로 그대로 답이에요.
+[확인] 합·곱으로 해도 같아요.
+$$\alpha+\beta=\dfrac32,\quad\alpha\beta=\dfrac52$$
+$$(\text{새 합})=\dfrac35,\quad(\text{새 곱})=\dfrac25$$
+$$5\left(x^2-\dfrac35x+\dfrac25\right)=5x^2-3x+2$$`);
+rw(381,r`① 원래 방정식에서
+$$\alpha+\beta=3,\quad\alpha\beta=5$$
+② 새 근 $2\alpha+1$ 과 $2\beta+1$
+(새 합) $(2\alpha+1)+(2\beta+1)$
+$$=2(\alpha+\beta)+2=8$$
+(새 곱) $(2\alpha+1)(2\beta+1)$
+$$=4\alpha\beta+2(\alpha+\beta)+1$$
+$$=20+6+1=27$$
+③ 방정식 세우기
+$$\therefore\ x^2-8x+27=0$$`);
+rw(382,r`① $\alpha$ 는 근이므로 넣으면 성립해요.
+$$\alpha^2-2\alpha+2=0\ \Rightarrow\ \alpha^2=2\alpha-2$$
+② $\alpha^2$ 자리에 넣어 차수를 낮추면
+$$\alpha^2-3\alpha+3=(2\alpha-2)-3\alpha+3=1-\alpha$$
+$\beta$ 도 똑같이
+$$\beta^2-3\beta+3=1-\beta$$
+③ 곱하면
+$$(1-\alpha)(1-\beta)=1-(\alpha+\beta)+\alpha\beta$$
+$\alpha+\beta=2,\ \alpha\beta=2$ 이므로
+$$=1-2+2$$
+$$\therefore\ 1$$`);
+rw(383,r`① 근을 대입
+$$\alpha^2+2\alpha-7=0\ \Rightarrow\ \alpha^2=7-2\alpha$$
+② 분모를 간단히
+$$\alpha^2+\alpha-7=(7-2\alpha)+\alpha-7=-\alpha$$
+$\beta$ 도 똑같이
+$$\beta^2+\beta-7=-\beta$$
+$$\text{식}=\dfrac{\beta}{-\alpha}+\dfrac{\alpha}{-\beta}$$
+③ 통분
+$$=-\dfrac{\alpha^2+\beta^2}{\alpha\beta}$$
+$\alpha+\beta=-2,\ \alpha\beta=-7$ 이므로
+$$\alpha^2+\beta^2=(-2)^2-2(-7)=18$$
+$$\therefore\ -\dfrac{18}{-7}=\dfrac{18}{7}$$`);
+rw(384,r`① 근을 대입
+$$\alpha^2-3\alpha-3=0\ \Rightarrow\ \alpha^2-3\alpha=3$$
+② 분모를 간단히
+$$\alpha^2-3\alpha-2=3-2=1$$
+$\beta$ 도 똑같이
+$$\beta^2-3\beta-2=1$$
+$$\text{식}=\alpha^2+\beta^2$$
+③ 합·곱 $\alpha+\beta=3,\ \alpha\beta=-3$
+$$\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta$$
+$$=9+6$$
+$$\therefore\ 15$$`);
+rw(385,r`① 근을 대입
+$$\alpha^2-5\alpha-5=0\ \Rightarrow\ \alpha^2-5\alpha=5$$
+$$\beta^2-5\beta-5=0\ \Rightarrow\ \beta^2-5\beta=5$$
+② 분모가 모두 $5$
+$$\text{식}=\dfrac{\alpha}{5}+\dfrac{\beta}{5}=\dfrac{\alpha+\beta}{5}$$
+③ $\alpha+\beta=5$ 이므로
+$$\therefore\ \dfrac55=1$$`);
+rw(386,r`$a,b$ 가 실수이고 한 근이 $1+2i$
+→ 다른 한 근은 켤레근 $1-2i$
+(합) $-\dfrac{-a}{1}=a$
+$$a=(1+2i)+(1-2i)=2$$
+(곱) $b$
+$$b=(1+2i)(1-2i)=1-4i^2=5$$
+$$\therefore\ ab=10$$`,{k:r`**실수 계수** → 켤레근
+$(p+qi)(p-qi)=p^2+q^2$`});
+rw(387,r`계수가 실수이고 한 근이 $5-2i$
+→ 다른 한 근은 켤레근 $5+2i$
+(합) $(5-2i)+(5+2i)=10$
+근과 계수의 관계에서 (합) $=-a$
+$$10=-a$$
+$$\therefore\ a=-10$$
+[확인] (곱) $25+4=29$ 로 상수항과 같아요.`,{k:r`**실수 계수** → 켤레근`});
+rw(388,r`인수분해가 바로 안 되면
+$=0$ 으로 놓고 근을 구해요.
+$$x^2-2x-2=0$$
+짝수 근의 공식 ($b'=-1$)
+$$x=1\pm\sqrt{1+2}=1\pm\sqrt3$$
+두 근이 $\alpha,\beta$ 이면 $(x-\alpha)(x-\beta)$
+$$\{x-(1+\sqrt3)\}\{x-(1-\sqrt3)\}$$
+$$\therefore\ (x-1-\sqrt3)(x-1+\sqrt3)$$`);
+rw(389,r`$=0$ 으로 놓고 근을 구해요.
+$$x^2-2x+4=0$$
+짝수 근의 공식 ($b'=-1$)
+$$x=1\pm\sqrt{1-4}=1\pm\sqrt3\,i$$
+$(x-\alpha)(x-\beta)$ 에 넣으면
+$$\{x-(1+\sqrt3\,i)\}\{x-(1-\sqrt3\,i)\}$$
+$$\therefore\ (x-1-\sqrt3\,i)(x-1+\sqrt3\,i)$$`);
+rw(390,r`$y=a(x-p)^2+q$ 와 비교해요.
+$$y=(x-0)^2-3$$
+꼭짓점 $(0,\,-3)$
+축의 방정식 $x=0$
+$a=1>0$ 이므로 아래로 볼록
+$y=0$ 이면 $x=\pm\sqrt3$ ($x$축과의 교점)
+@G`);
+rw(391,r`$y=a(x-p)^2+q$ 와 비교하면
+$$a=-2,\ p=-2,\ q=8$$
+꼭짓점 $(-2,\,8)$
+축의 방정식 $x=-2$
+$a<0$ 이므로 위로 볼록
+$y=0$ 이면
+$$(x+2)^2=4\ \Rightarrow\ x=0,\ -4$$
+@G`,{g:G([-5.5,1.8],[[x=>-2*(x+2)**2+8,-4.5,.5]],[P(-2,8),P(-4,0,"-4"),P(0,0,"")])});
+rw(392,r`$x$의 계수 $-2$ 의 반은 $-1$
+$(-1)^2=1$ 을 더하고 빼요.
+$$y=(x^2-2x+1)-1$$
+$$=(x-1)^2-1$$
+꼭짓점 $(1,\,-1)$
+축의 방정식 $x=1$
+$y=x(x-2)$ 이므로 $x$축과는 $x=0$ 과 $2$
+@G`);
+rw(393,r`$-$ 로 먼저 묶어요.
+$$y=-(x^2+4x+4)$$
+$$=-(x+2)^2$$
+꼭짓점 $(-2,\,0)$
+축의 방정식 $x=-2$
+위로 볼록이고 $x$축에 접해요.
+$x=0$ 이면 $y=-4$ ($y$절편)
+@G`);
+rw(394,r`① $2$로 $x$항까지만 묶기
+$$y=2(x^2-6x)+5$$
+② 괄호 안에 $9$를 더하고 빼기
+$$y=2(x^2-6x+9-9)+5$$
+$$=2(x-3)^2-18+5$$
+$$=2(x-3)^2-13$$
+꼭짓점 $(3,\,-13)$
+축의 방정식 $x=3$
+$y$절편은 $5$
+@G`);
+rw(395,r`① $-3$으로 $x$항까지만 묶기
+$$y=-3(x^2+2x)+1$$
+② 괄호 안에 $1$을 더하고 빼기
+$$y=-3(x^2+2x+1-1)+1$$
+$$=-3(x+1)^2+3+1$$
+$$=-3(x+1)^2+4$$
+꼭짓점 $(-1,\,4)$
+축의 방정식 $x=-1$
+$y$절편은 $1$
+@G`);
+Q[396].s=r`**보는 순서**
+① 볼록 방향 → $a$ 의 부호
+② 축의 위치 → $b$ 의 부호 (축 $x=-\dfrac{b}{2a}$)
+③ $y$축과 만나는 점 → $c$ 의 부호
+축이 왼쪽이면 $a,b$ 같은 부호
+축이 오른쪽이면 $a,b$ 다른 부호
+`+Q[396].s;
+rw(397,r`① 꼭짓점이 $(2,\,1)$ 이므로
+$$y=a(x-2)^2+1$$
+② 점 $(3,\,2)$ 를 대입
+$$2=a(3-2)^2+1$$
+$$\therefore\ a=1$$
+$$y=(x-2)^2+1$$
+③ $y$절편은 $x=0$ 일 때
+$$y=4+1=5$$
+@G`,{g:G([-1,5],[[x=>(x-2)**2+1,-.3,4.3]],[P(2,1),P(3,2),P(0,5)])});
+rw(398,r`① 축이 $x=1$ 이므로
+$$y=a(x-1)^2+q$$
+② 두 점 대입
+$(2,\,0)$ → $a+q=0$
+$(-1,\,6)$ → $4a+q=6$
+두 식을 빼면 $3a=6$
+$$a=2,\ q=-2$$
+$$y=2(x-1)^2-2$$
+③ $x=-2$ 대입
+$$k=2\cdot(-3)^2-2$$
+$$\therefore\ k=16$$
+@G`,{g:G([-3,4],[[x=>2*(x-1)**2-2,-2,3]],[P(2,0),P(-1,6),P(-2,16),P(1,-2)])});
+rw(399,r`① $x$축과 $(-3,0),(-1,0)$ 에서 만나므로
+$$f(x)=a(x+3)(x+1)$$
+② 축은 두 교점의 한가운데
+$$x=\dfrac{-3+(-1)}{2}=-2$$
+꼭짓점의 $y$좌표가 $-2$ 이므로
+$$f(-2)=a\cdot1\cdot(-1)=-2$$
+$$a=2$$
+③ $x=1$ 대입
+$$f(1)=2\cdot4\cdot2$$
+$$\therefore\ 16$$
+@G`,{g:G([-4.5,2],[[x=>2*(x+3)*(x+1),-4,1]],[P(-3,0,"-3"),P(-1,0,"-1"),P(-2,-2),P(1,16)])});
+rw(400,r`① $(0,\,8)$ 대입
+$$c=8$$
+② $(1,\,3)$ 대입
+$$a+b+8=3\ \Rightarrow\ a+b=-5$$
+③ $(3,\,-1)$ 대입
+$$9a+3b+8=-1\ \Rightarrow\ 9a+3b=-9$$
+양변을 $3$으로 나누면
+$$3a+b=-3$$
+②와 연립 (두 식을 빼면)
+$$2a=2\ \Rightarrow\ a=1$$
+$$b=-6$$
+$$\therefore\ a-b-c=1-(-6)-8=-1$$`);
+rw(401,r`$x$축과의 교점 → $y=0$ 을 대입해요.
+교점의 $x$좌표는 방정식의 **실근**이에요.
+1) $2x^2-6x=0$
+$$2x(x-3)=0$$
+$$x=0,\ 3$$
+2) $x^2-3x-10=0$
+$$(x-5)(x+2)=0$$
+$$x=-2,\ 5$$
+3) $-x^2+4x+2=0$
+양변에 $-1$ 을 곱하면 $x^2-4x-2=0$
+$$x=2\pm\sqrt{4+2}=2\pm\sqrt6$$
+4) $x^2-5x+2=0$
+$$x=\dfrac{5\pm\sqrt{25-8}}{2}=\dfrac{5\pm\sqrt{17}}{2}$$
+5) $-4x^2+4x-1=0$
+$$-(2x-1)^2=0$$
+$$x=\dfrac12$$`);
+rw(402,r`교점의 개수 = $y=0$ 의 **실근**의 개수
+→ 판별식의 부호로 알 수 있어요.
+1) $x^2+x+3=0$
+$D=1-12=-11<0$ → $0$개
+@G
+2) $4x^2-4x+1=0$
+$\dfrac D4=4-4=0$ → $1$개
+3) $x^2+x-2=0$
+$D=1+8=9>0$ → $2$개
+@G
+4) $x^2+6x+9=0$
+$\dfrac D4=9-9=0$ → $1$개
+@G
+5) $-2x^2+x-1=0$
+$D=1-8=-7<0$ → $0$개`,{g:[G([-3,2],[[x=>x*x+x+3,-2.5,1.5]],[],{col:[0]}),G([-3,2],[[x=>x*x+x-2,-2.6,1.6]],[P(-2,0,"-2"),P(1,0,"1")],{col:[1]}),G([-5,1],[[x=>(x+3)**2,-4.8,-1.2]],[P(-3,0,"-3")],{col:[2]})]});
+rw(403,r`교점 → $y$가 같으니까 두 식을 연립해요.
+교점의 $x$좌표는 연립한 방정식의 **실근**!
+1) $-x^2+4x+1=-x+5$
+$$x^2-5x+4=0$$
+$$(x-1)(x-4)=0\ \Rightarrow\ x=1,\ 4$$
+@G
+2) $x^2-x+5=3x+1$
+$$x^2-4x+4=0$$
+$$(x-2)^2=0\ \Rightarrow\ x=2$$
+@G
+3) $x^2+2x+2=-x+1$
+$$x^2+3x+1=0$$
+$$x=\dfrac{-3\pm\sqrt{9-4}}{2}=\dfrac{-3\pm\sqrt5}{2}$$
+@G
+4) $2x^2-x+3=-2x+4$
+$$2x^2+x-1=0$$
+$$(2x-1)(x+1)=0\ \Rightarrow\ x=-1,\ \dfrac12$$
+@G`,{g:[G([-1,6],[[x=>-x*x+4*x+1,-.4,4.8],[x=>-x+5,-.4,5.4]],[P(1,4),P(4,1)]),
+G([-1,5],[[x=>x*x-x+5,-.6,3.6],[x=>3*x+1,-.3,3.6]],[P(2,7)]),
+G([-4.5,2],[[x=>x*x+2*x+2,-3.4,1.2],[x=>-x+1,-3.6,1.4]],[]),
+G([-2.2,2.2],[[x=>2*x*x-x+3,-1.4,1.3],[x=>-2*x+4,-1.6,1.5]],[P(-1,6),P(.5,3)])]});
+rw(404,r`연립해서 판별식의 부호를 봐요.
+$D>0$ 두 점, $D=0$ 접함, $D<0$ 안 만남
+1) $x^2+6x-5=-2x-4$
+$$x^2+8x-1=0$$
+$$\dfrac D4=16+1=17>0$$
+→ 서로 다른 두 점에서 만난다.
+@G
+2) $3x^2-7x-4=-x-7$
+$$3x^2-6x+3=0$$
+$$\dfrac D4=9-9=0$$
+→ 접한다.
+@G
+3) $-2x^2+x-4=-5x+1$
+$$-2x^2+6x-5=0$$
+$$\dfrac D4=9-10=-1<0$$
+→ 만나지 않는다.
+@G`,{g:[G([-10,3],[[x=>x*x+6*x-5,-9,2],[x=>-2*x-4,-9,2]],[]),
+G([-1.5,4],[[x=>3*x*x-7*x-4,-.6,3],[x=>-x-7,-.6,3]],[P(1,-8)]),
+G([-1.5,3.5],[[x=>-2*x*x+x-4,-.8,2.2],[x=>-5*x+1,-.6,3]],[])]});
+rw(405,r`수직인 두 직선은 (기울기의 곱) $=-1$
+1) 주어진 직선의 기울기 $-\dfrac12$
+→ 구하는 직선의 기울기 $2$
+$y=2x+n$ 으로 놓고 연립
+$$-x^2+2=2x+n$$
+$$x^2+2x+n-2=0$$
+접하므로 $\dfrac D4=0$
+$$1-(n-2)=0\ \Rightarrow\ n=3$$
+$$\therefore\ y=2x+3$$
+@G
+2) 주어진 직선의 기울기 $\dfrac12$
+→ 구하는 직선의 기울기 $-2$
+$y=-2x+n$ 으로 놓고 연립
+$$x^2+2x-3=-2x+n$$
+$$x^2+4x-3-n=0$$
+$$\dfrac D4=4+3+n=0\ \Rightarrow\ n=-7$$
+$$\therefore\ y=-2x-7$$
+@G`,{g:[G([-3.5,2.5],[[x=>-x*x+2,-2.5,2],[x=>2*x+3,-2.8,1]],[P(-1,1)]),
+G([-4.5,2.5],[[x=>x*x+2*x-3,-4,2],[x=>-2*x-7,-3.8,.6]],[P(-2,-3)])]});
+rw(406,r`점 $P(p,q)$ 를 지나고 기울기가 $m$ 인 직선
+$$y=m(x-p)+q$$
+1) $y=m(x-2)+3$
+연립하면
+$$x^2-3x+5=mx-2m+3$$
+$$x^2-(m+3)x+2m+2=0$$
+접하므로
+$$D=(m+3)^2-4(2m+2)=0$$
+$$m^2-2m+1=0\ \Rightarrow\ m=1$$
+$$\therefore\ y=x+1$$
+@G
+2) $y=m(x-1)+1$
+연립하면
+$$2x^2-3x+2=mx-m+1$$
+$$2x^2-(m+3)x+m+1=0$$
+접하므로
+$$D=(m+3)^2-8(m+1)=0$$
+$$m^2-2m+1=0\ \Rightarrow\ m=1$$
+$$\therefore\ y=x$$
+@G`,{g:[G([-1.5,4.5],[[x=>x*x-3*x+5,-.5,3.8],[x=>x+1,-.8,4]],[P(2,3)]),
+G([-1.5,3],[[x=>2*x*x-3*x+2,-.5,2.2],[x=>x,-.8,2.6]],[P(1,1)])]});
+const xint=(n,a,b,fac,exp,ask)=>rw(n,r`① 그래프가 $x$축과 $x=${a}$ 와 $x=${b}$ 에서 만나요.
+→ 방정식의 두 **실근**이 $${a}$ 와 $${b}$
+@G
+② $x^2$의 계수가 $1$ 이므로
+$$y=${fac}$$
+$$=${exp}$$
+③ $y=x^2+ax+b$ 와 계수를 비교해서
+${ask}`);
+xint(407,"-2","3","(x+2)(x-3)","x^2-x-6",r`$$a=-1,\ b=-6$$
+$$\therefore\ a+b=-7$$`);
+xint(408,"-3","5","(x+3)(x-5)","x^2-2x-15",r`$$a=-2,\ b=-15$$
+$$\therefore\ ab=30$$`);
+rw(409,r`① $x$절편이 $-2$ 와 $1$ 이므로
+$$y=a(x+2)(x-1)$$
+② $y$절편이 $-2$ → $x=0$ 일 때 $y=-2$
+$$a\cdot2\cdot(-1)=-2$$
+$$a=1$$
+@G
+③ 전개하면
+$$y=(x+2)(x-1)=x^2+x-2$$
+$$a=1,\ b=1,\ c=-2$$
+$$\therefore\ a^2+b^2+c^2=1+1+4=6$$`);
+rw(410,r`① $H$ 를 원점으로 놓으면
+$\overline{AC}=4$ 이므로 $A(-2,\,0),\ C(2,\,0)$
+$\overline{BH}=2$ 이므로 꼭짓점 $B(0,\,2)$
+@G
+② 꼭짓점이 $(0,\,2)$ 이므로
+$$y=ax^2+2$$
+③ 점 $C(2,\,0)$ 을 대입
+$$0=4a+2\ \Rightarrow\ a=-\dfrac12$$
+$$\therefore\ y=-\dfrac12x^2+2$$`);
+rw(411,r`두 교점의 $x$좌표를 $\alpha$ 와 $\beta$ 라 하면
+$3x^2+ax-2=0$ 의 두 **실근**
+$$\alpha+\beta=-\dfrac a3,\quad\alpha\beta=-\dfrac23$$
+두 교점 사이의 거리 = $|\alpha-\beta|=\dfrac53$
+@G
+양변을 제곱하면
+$$(\alpha-\beta)^2=\dfrac{25}{9}$$
+$$(\alpha+\beta)^2-4\alpha\beta=\dfrac{25}{9}$$
+$$\dfrac{a^2}{9}+\dfrac83=\dfrac{25}{9}$$
+양변에 $9$를 곱하면
+$$a^2+24=25$$
+$$a=\pm1$$
+$$\therefore\ (\text{곱})=-1$$`,{g:G([-1.8,1.6],[[x=>3*x*x+x-2,-1.4,1.05]],[P(-1,0,r`\alpha`),P(2/3,0,r`\beta`)])});
+rw(412,r`두 교점의 $x$좌표를 $\alpha$ 와 $\beta$ 라 하면
+$$\alpha+\beta=-k,\quad\alpha\beta=-2$$
+두 교점 사이의 거리 = $|\alpha-\beta|=3$
+$$(\alpha-\beta)^2=9$$
+$$(\alpha+\beta)^2-4\alpha\beta=9$$
+$$k^2+8=9$$
+$$k^2=1\ \Rightarrow\ k=\pm1$$
+$k$는 양수이므로
+$$\therefore\ k=1$$`);
+rw(413,r`$x$축에 접한다 ⇔ 중근 ⇔ $\dfrac D4=0$
+$$\dfrac D4=(-k)^2-(2k^2+4k-5)=0$$
+$$k^2-2k^2-4k+5=0$$
+$$k^2+4k-5=0$$
+$$(k+5)(k-1)=0$$
+$$k=-5\ \text{또는}\ k=1$$
+$$\therefore\ (\text{합})=-4$$`);
+rw(414,r`$x$축에 접한다 ⇔ $D=0$
+$$D=(k-1)^2-4(k^2+k-2)=0$$
+$$k^2-2k+1-4k^2-4k+8=0$$
+$$-3k^2-6k+9=0$$
+양변을 $-3$으로 나누면
+$$k^2+2k-3=0$$
+$$(k+3)(k-1)=0$$
+$$k=-3\ \text{또는}\ k=1$$
+$$\therefore\ (\text{합})=-2$$`);
+rw(415,r`서로 다른 두 점에서 만난다 ⇔ $\dfrac D4>0$
+$$\dfrac D4=(k+1)^2-(k^2-7)>0$$
+$$k^2+2k+1-k^2+7>0$$
+$$2k+8>0$$
+$$k>-4$$
+$-4$ 는 포함되지 않으니까
+$$\therefore\ (\text{정수 }k\text{의 최솟값})=-3$$`);
+rw(416,r`① $x$축에 접하므로 $\dfrac D4=0$
+$$\dfrac D4=(a+k)^2-(k^2+6k+b)=0$$
+$$k^2+2ak+a^2-k^2-6k-b=0$$
+② $k$에 대해 정리
+$$(2a-6)k+(a^2-b)=0$$
+③ $k$에 관계없이 성립 → 항등식
+$$2a-6=0,\quad a^2-b=0$$
+$$a=3,\ b=9$$
+$$\therefore\ ab=27$$`,{h:r`먼저 접하는 조건 $\dfrac D4=0$ 을 써요.
+그 다음 $k$ 에 관계없이 성립 → $k$ 에 대한 항등식`});
+rw(417,r`① 연립
+$$x^2-4x+k=x+3$$
+$$x^2-5x+k-3=0$$
+② 두 점에서 만나므로 $D>0$
+$$D=25-4(k-3)>0$$
+$$37-4k>0\ \Rightarrow\ k<\dfrac{37}{4}$$
+③ $\dfrac{37}{4}=9.25$ 보다 작은 자연수
+$1,2,3,\cdots,9$
+$$\therefore\ 9\text{개}$$`);
+rw(418,r`① 연립
+$$x^2-x+k=2x+5$$
+$$x^2-3x+k-5=0$$
+② 두 점에서 만나므로 $D>0$
+$$D=9-4(k-5)>0$$
+$$29-4k>0\ \Rightarrow\ k<\dfrac{29}{4}$$
+③ $\dfrac{29}{4}=7.25$ 보다 작은 자연수
+$1,2,3,\cdots,7$
+$$\therefore\ 7\text{개}$$`);
+rw(419,r`① 연립
+$$-x^2+3x-k=4x-3$$
+모두 우변으로 넘기면
+$$x^2+x+k-3=0$$
+② 만나지 않으므로 $D<0$
+$$D=1-4(k-3)<0$$
+$$13-4k<0\ \Rightarrow\ k>\dfrac{13}{4}$$
+③ $\dfrac{13}{4}=3.25$ 보다 큰 가장 작은 자연수
+$$\therefore\ 4$$`);
+rw(420,r`'항상 위' → 모든 $x$에서
+$$x^2-2kx+3>-4x-k^2$$
+① 왼쪽으로 모두 넘기면
+$$x^2-2(k-2)x+k^2+3>0$$
+② 아래로 볼록한 그래프가 $x$축보다 위에 있으려면
+$x$축과 만나지 않아야 해요. → $\dfrac D4<0$
+@G
+$$\dfrac D4=(k-2)^2-(k^2+3)<0$$
+$$-4k+1<0\ \Rightarrow\ k>\dfrac14$$
+③
+$$\therefore\ (\text{정수 }k\text{의 최솟값})=1$$`,{g:G([-4,2],[[x=>(x+1)**2+3,-2.9,.9]],[])});
+rw(421,r`① 연립
+$$x^2+kx+2=x+1$$
+$$x^2+(k-1)x+1=0$$
+② 접하므로 $D=0$
+$$D=(k-1)^2-4=0$$
+$$(k-1)^2=4$$
+$$k-1=\pm2$$
+$$k=3\ \text{또는}\ k=-1$$
+$$\therefore\ (\text{합})=2$$`);
+rw(422,r`교점의 $x$좌표가 $-1$ 과 $2$
+→ 연립한 방정식의 두 **실근**이 $-1$ 과 $2$
+@G
+① 연립
+$$2x^2+ax+3=2x+b$$
+$$2x^2+(a-2)x+3-b=0$$
+② (합) $-1+2=1$
+$$-\dfrac{a-2}{2}=1\ \Rightarrow\ a=0$$
+(곱) $(-1)\times2=-2$
+$$\dfrac{3-b}{2}=-2\ \Rightarrow\ b=7$$
+$$\therefore\ b-a=7$$`,{g:G([-2.2,3.2],[[x=>2*x*x+3,-1.8,2.5],[x=>2*x+7,-1.8,2.6]],[P(-1,5),P(2,11)])});
+rw(423,r`① 연립
+$$x^2+ax+b=x-a$$
+$$x^2+(a-1)x+a+b=0$$
+② 교점의 $x$좌표 = 이 방정식의 **실근**
+(합) $-(a-1)=4$
+$$a=-3$$
+(곱) $a+b=-2$
+$$-3+b=-2\ \Rightarrow\ b=1$$
+@G
+$$\therefore\ ab=-3$$`,{g:G([-1.5,6],[[x=>x*x-3*x+1,-1,5],[x=>x+3,-1,5.4]],[P(2-Math.sqrt(6),5-Math.sqrt(6),""),P(2+Math.sqrt(6),5+Math.sqrt(6),"")])});
+rw(424,r`① 연립
+$$2x^2-x-1=3x+k$$
+$$2x^2-4x-1-k=0$$
+② 두 근의 합은 $-\dfrac{-4}{2}=2$
+$A$의 $x$좌표가 $3$ 이므로
+$B$의 $x$좌표는 $2-3=-1$
+③ $y=2x^2-x-1$ 에 $x=-1$ 대입
+$$y=2+1-1=2$$
+$$\therefore\ B(-1,\,2)$$
+@G`,{g:G([-2.5,4.5],[[x=>2*x*x-x-1,-1.6,3.4],[x=>3*x+5,-1.8,3.5]],[P(3,14,"A(3,\\,14)"),P(-1,2,"B(-1,\\,2)")])});
+rw(425,r`교점의 $x$좌표가 $-2$ 와 $3$
+→ 연립한 방정식의 두 **실근**
+@G
+① 연립
+$$2x^2-3x+1=ax+b$$
+$$2x^2-(a+3)x+1-b=0$$
+② (합) $-2+3=1$
+$$\dfrac{a+3}{2}=1\ \Rightarrow\ a=-1$$
+(곱) $(-2)\times3=-6$
+$$\dfrac{1-b}{2}=-6\ \Rightarrow\ b=13$$
+$$\therefore\ a+b=12$$`,{g:G([-3.2,4.2],[[x=>2*x*x-3*x+1,-2.4,3.4],[x=>-x+13,-2.6,3.6]],[P(-2,15),P(3,10)])});
+rw(426,r`$p,q$ 가 유리수이고 한 근이 $1-\sqrt3$
+→ 다른 근은 켤레근 $1+\sqrt3$
+① 연립
+$$x^2+px+q=3x-1$$
+$$x^2+(p-3)x+q+1=0$$
+② 두 근 $1-\sqrt3,\ 1+\sqrt3$
+(합) $2=-(p-3)$
+$$p=1$$
+(곱) $(1-\sqrt3)(1+\sqrt3)=-2=q+1$
+$$q=-3$$
+$$\therefore\ p-q=1-(-3)=4$$`,{k:r`**유리수 계수** → 켤레근`});
+rw(427,r`$a,b$ 가 유리수이고 한 근이 $3+2\sqrt2$
+→ 다른 근은 켤레근 $3-2\sqrt2$
+① 연립
+$$x^2-4x+5=ax+b$$
+$$x^2-(a+4)x+5-b=0$$
+② (합) $6=a+4$
+$$a=2$$
+(곱) $(3+2\sqrt2)(3-2\sqrt2)=9-8=1$
+$$5-b=1\ \Rightarrow\ b=4$$
+$$\therefore\ a+b=6$$`,{k:r`**유리수 계수** → 켤레근`});
+const tan=(n,s,g)=>rw(n,s,{g});
+tan(428,r`① 기울기가 $1$ 이므로 $a=1$
+직선을 $y=x+b$ 로 놓기
+② 연립
+$$x^2-5x+2=x+b$$
+$$x^2-6x+2-b=0$$
+③ 접하므로 $\dfrac D4=0$
+$$9-(2-b)=0$$
+$$b=-7$$
+@G
+$$\therefore\ b-a=-7-1=-8$$`,G([-1,7],[[x=>x*x-5*x+2,0,5.6],[x=>x-7,0,6]],[P(3,-4)]));
+tan(429,r`① 기울기가 $-2$ 이므로 $a=-2$
+직선을 $y=-2x+b$ 로 놓기
+② 연립
+$$-x^2+2x+4=-2x+b$$
+$$x^2-4x+b-4=0$$
+③ 접하므로 $\dfrac D4=0$
+$$4-(b-4)=0$$
+$$b=8$$
+@G
+$$\therefore\ ab=-16$$`,G([-1.5,5],[[x=>-x*x+2*x+4,-.8,4],[x=>-2*x+8,-.3,4.2]],[P(2,4)]));
+tan(430,r`① $x$축 방향으로 $k$만큼 평행이동
+→ $x$ 대신 $x-k$
+$$y=3(x-k)+5$$
+② 연립
+$$x^2-x+12=3x-3k+5$$
+$$x^2-4x+3k+7=0$$
+③ 접하므로 $\dfrac D4=0$
+$$4-(3k+7)=0$$
+$$-3k-3=0$$
+$$\therefore\ k=-1$$
+@G`,G([-2,5],[[x=>x*x-x+12,-1.2,3.8],[x=>3*x+8,-1.5,4]],[P(2,14)]));
+tan(431,r`① $y=-2x+1$ 에 평행 → 기울기가 같다.
+$$a=-2$$
+직선을 $y=-2x+b$ 로 놓기
+② 연립
+$$x^2+2x-3=-2x+b$$
+$$x^2+4x-3-b=0$$
+③ 접하므로 $\dfrac D4=0$
+$$4-(-3-b)=0$$
+$$7+b=0\ \Rightarrow\ b=-7$$
+@G
+$$\therefore\ a+b=-9$$`,G([-4.5,2.5],[[x=>x*x+2*x-3,-4,2],[x=>-2*x-7,-3.6,1]],[P(-2,-3)]));
+Q[432].s=r`점 $(0,\,18)$ 을 지나므로 직선을 $y=mx+18$ 로 놓아요.
+연립하면
+$$-\dfrac19x^2+2x=mx+18$$
+양변에 $-9$ 를 곱하면
+$$x^2-18x=-9mx-162$$
+`+Q[432].s.slice(Q[432].s.indexOf("$$x^2+9(m-2)x"));
+const vtx=(n,steps,concl,g)=>rw(n,r`${steps}
+${concl}
+@G`,{g});
+vtx(433,r`① 완전제곱식으로
+$x$의 계수 $-4$ 의 반 $-2$, 제곱 $4$
+$$y=(x^2-4x+4)-4+2$$
+$$=(x-2)^2-2$$
+② $x^2$의 계수가 양수 → 아래로 볼록`,r`꼭짓점에서 최소, 최댓값은 없어요.
+$$\therefore\ x=2\text{ 에서 최솟값 }-2$$`,G([-1,5],[[x=>(x-2)**2-2,-.4,4.4]],[P(2,-2)]));
+vtx(434,r`① $-$ 로 $x$항까지 묶기
+$$y=-(x^2-12x)+3$$
+$$=-(x^2-12x+36-36)+3$$
+$$=-(x-6)^2+39$$
+② $x^2$의 계수가 음수 → 위로 볼록`,r`꼭짓점에서 최대, 최솟값은 없어요.
+$$\therefore\ x=6\text{ 에서 최댓값 }39$$`,G([-2,14],[[x=>-((x-6)**2)+39,-.5,12.5]],[P(6,39)]));
+vtx(435,r`① $2$ 로 $x$항까지 묶기
+$$y=2(x^2+4x)-1$$
+$$=2(x^2+4x+4-4)-1$$
+$$=2(x+2)^2-9$$
+② $x^2$의 계수가 양수 → 아래로 볼록`,r`꼭짓점에서 최소
+$$\therefore\ x=-2\text{ 에서 최솟값 }-9$$`,G([-5.5,1.5],[[x=>2*(x+2)**2-9,-4.8,.8]],[P(-2,-9)]));
+vtx(436,r`① $3$ 으로 $x$항까지 묶기
+$$y=3(x^2+2x)-2$$
+$$=3(x^2+2x+1-1)-2$$
+$$=3(x+1)^2-5$$
+② $x^2$의 계수가 양수 → 아래로 볼록`,r`꼭짓점에서 최소
+$$\therefore\ x=-1\text{ 에서 최솟값 }-5$$`,G([-4,2],[[x=>3*(x+1)**2-5,-3,1]],[P(-1,-5)]));
+vtx(437,r`① $-2$ 로 $x$항까지 묶기
+$$y=-2(x^2+4x)+1$$
+$$=-2(x^2+4x+4-4)+1$$
+$$=-2(x+2)^2+9$$
+② $x^2$의 계수가 음수 → 위로 볼록`,r`꼭짓점에서 최대
+$$\therefore\ x=-2\text{ 에서 최댓값 }9$$`,G([-5,1.5],[[x=>-2*(x+2)**2+9,-4.4,.4]],[P(-2,9)]));
+rw(438,r`① 이미 표준형
+$$f(x)=2(x+3)^2-1$$
+꼭짓점 $(-3,\,-1)$, 아래로 볼록
+② 축 $x=-3$ 은 범위 $-5\le x\le-2$ 안
+③ 꼭짓점과 양 끝의 값
+$$f(-5)=2\cdot4-1=7$$
+$$f(-3)=-1$$
+$$f(-2)=2\cdot1-1=1$$
+@G
+$$\therefore\ (\text{최댓값})=7,\quad(\text{최솟값})=-1$$`,{c:r`범위 안의 그래프(실선)만 봐요.`});
+const rng=(n,form,inout,vals,ans)=>rw(n,r`① 표준형
+${form}
+② 축의 위치 확인
+${inout}
+③ 값 계산
+${vals}
+@G
+$$\therefore\ ${ans}$$`);
+rng(439,r`$$f(x)=(x^2-6x+9)-9+4$$
+$$=(x-3)^2-5$$`,r`축 $x=3$ 은 범위 $0\le x\le4$ 안
+→ 꼭짓점에서 최솟값`,r`$$f(0)=4,\quad f(3)=-5,\quad f(4)=-4$$`,r`(\text{최댓값})=4,\quad(\text{최솟값})=-5`);
+rng(440,r`$$f(x)=(x^2+2x+1)-1-3$$
+$$=(x+1)^2-4$$`,r`축 $x=-1$ 은 범위 $-1\le x\le2$ 의 왼쪽 끝
+→ 오른쪽으로 갈수록 커져요.`,r`$$f(-1)=-4,\quad f(2)=5$$`,r`(\text{최댓값})=5,\quad(\text{최솟값})=-4`);
+rng(441,r`$$f(x)=-(x^2+x)+6$$
+$$=-\left(x+\dfrac12\right)^2+\dfrac14+6$$
+$$=-\left(x+\dfrac12\right)^2+\dfrac{25}{4}$$`,r`축 $x=-\dfrac12$ 은 범위 $-3\le x\le1$ 안
+→ 위로 볼록이라 꼭짓점에서 최댓값`,r`$$f(-3)=0,\quad f\left(-\dfrac12\right)=\dfrac{25}{4},\quad f(1)=4$$`,r`(\text{최댓값})=\dfrac{25}{4},\quad(\text{최솟값})=0`);
+rng(442,r`$$f(x)=-(x^2-8x+16)+16-3$$
+$$=-(x-4)^2+13$$`,r`축 $x=4$ 는 범위 $1\le x\le3$ 밖 (오른쪽)
+→ 범위 안에서는 계속 증가
+→ 꼭짓점의 값 $13$ 은 답이 아니에요.`,r`$$f(1)=4,\quad f(3)=12$$`,r`(\text{최댓값})=12,\quad(\text{최솟값})=4`);
+rw(443,r`$x^2$의 계수가 $1$ 이고 $x=2$ 에서 최솟값 $b$
+→ 꼭짓점이 $(2,\,b)$
+$$y=(x-2)^2+b$$
+@G
+전개하면
+$$y=x^2-4x+4+b$$
+$y=x^2+ax+3$ 과 계수 비교
+$$a=-4$$
+$$4+b=3\ \Rightarrow\ b=-1$$
+$$\therefore\ a+b=-5$$`,{g:G([-1,5],[[x=>(x-2)**2-1,-.3,4.3]],[P(2,-1,"(2,\\,b)")])});
+rw(444,r`① $x$절편이 $-3$ 과 $2$ 이고 $x^2$의 계수가 $1$
+$$y=(x+3)(x-2)$$
+② 축은 두 $x$절편의 한가운데
+$$x=\dfrac{-3+2}{2}=-\dfrac12$$
+@G
+③ 아래로 볼록이라 축에서 최솟값
+$$y=\left(-\dfrac12+3\right)\left(-\dfrac12-2\right)$$
+$$=\dfrac52\cdot\left(-\dfrac52\right)$$
+$$\therefore\ -\dfrac{25}{4}$$`,{g:G([-4.5,3.5],[[x=>(x+3)*(x-2),-3.8,2.8]],[P(-3,0,"-3"),P(2,0,"2"),P(-.5,-6.25)])});
+rw(445,r`① $x=1$ 에서 최댓값 $1$
+→ 꼭짓점이 $(1,\,1)$, 위로 볼록
+$$f(x)=a(x-1)^2+1$$
+② $f(-1)=-7$ 대입
+$$a(-1-1)^2+1=-7$$
+$$4a=-8\ \Rightarrow\ a=-2$$
+@G
+③ 전개
+$$f(x)=-2(x^2-2x+1)+1$$
+$$=-2x^2+4x-1$$
+$$a=-2,\ b=4,\ c=-1$$
+$$\therefore\ 2a+b+c=-4+4-1=-1$$`,{g:G([-2,4],[[x=>-2*(x-1)**2+1,-1.2,3.2]],[P(1,1),P(-1,-7)])});
+rw(446,r`① 표준형
+$$y=(x-3)^2+k-9$$
+② 축 $x=3$ 은 범위 $1\le x\le4$ 안
+→ 꼭짓점에서 최솟값
+$$m=f(3)=k-9$$
+최댓값은 축에서 더 먼 $x=1$ 에서
+$$M=f(1)=k-5$$
+@G
+③ $M+m=10$
+$$(k-5)+(k-9)=10$$
+$$2k=24$$
+$$\therefore\ k=12$$`,{g:RG(x=>(x-3)**2+3,1,4,[-.8,5.5],[P(1,7,"(1,\\,M)"),P(3,3,"(3,\\,m)"),P(4,4,"")])});
+rw(447,r`① 축 $x=-\dfrac a2=2$
+$$a=-4$$
+$$f(x)=x^2-4x+b$$
+② 아래로 볼록 → 축에서 먼 끝에서 최대
+$x=-1$ 은 축에서 $3$ 만큼
+$x=3$ 은 축에서 $1$ 만큼
+@G
+③ $x=-1$ 에서 최댓값 $9$
+$$f(-1)=1+4+b=9$$
+$$b=4$$
+$$\therefore\ a+b=0$$`);
+rw(448,r`① 표준형
+$$y=-2(x^2-6x)+k-3$$
+$$=-2(x-3)^2+18+k-3$$
+$$=-2(x-3)^2+k+15$$
+② 위로 볼록 → 꼭짓점의 $y$좌표가 최댓값
+@G
+$$k+15=3$$
+$$\therefore\ k=-12$$`,{g:G([-1,6],[[x=>-2*(x-3)**2+3,1,5]],[P(3,3)])});
+rw(449,r`① 최솟값이 있으려면 아래로 볼록 → $m>0$
+② 표준형
+$$y=m(x^2-4x)+1$$
+$$=m(x-2)^2-4m+1$$
+③ 꼭짓점의 $y$좌표가 최솟값
+@G
+$$1-4m=-3$$
+$$4m=4$$
+$$\therefore\ m=1$$`,{g:G([-1,5],[[x=>x*x-4*x+1,-.4,4.4]],[P(2,-3)])});
+rw(450,r`① (나) 축 $x=1$, (다) 최솟값 $-3$
+→ 꼭짓점 $(1,\,-3)$
+$$f(x)=a(x-1)^2-3$$
+② (가) 점 $(-1,\,1)$ 대입
+$$a(-2)^2-3=1$$
+$$4a=4\ \Rightarrow\ a=1$$
+@G
+③ $x=2$ 대입
+$$f(2)=(2-1)^2-3$$
+$$\therefore\ -2$$`,{g:G([-2.2,4.2],[[x=>(x-1)**2-3,-1.6,3.6]],[P(-1,1),P(1,-3),P(2,-2)])});
+rw(451,r`반복되는 $x^2-2x$ 를 $t$ 로 놓아요.
+① $t$의 범위
+$$t=x^2-2x=(x-1)^2-1$$
+@G
+$x$는 모든 실수이므로
+$$t\ge-1$$
+② $y$를 $t$에 대한 식으로
+$$y=t^2+4t-3=(t+2)^2-7$$
+③ $t\ge-1$ 부분만 그려요.
+@G
+축 $t=-2$ 는 범위 밖
+→ $t=-1$ 에서 최소
+$$y=(-1)^2+4(-1)-3=-6$$
+$$\therefore\ (\text{최솟값})=-6$$`,{g:[G([-2,4],[[x=>x*x-2*x,-1.2,3.2]],[P(1,-1)],{v:"t",col:[0]}),
+{h:"t",v:"y",col:[1],x:[-4,2.5],c:[[t=>(t+2)**2-7,-1,1]],dash:t=>(t+2)**2-7,pt:[P(-1,-6)]}]});
+rw(452,r`반복되는 $2x-1$ 을 $t$ 로 놓아요.
+① $t$의 범위 ($1\le x\le4$)
+$x=1$ 이면 $t=1$, $x=4$ 이면 $t=7$
+@G
+$$1\le t\le7$$
+② $y$를 $t$에 대한 식으로
+$$y=t^2-4t+5=(t-2)^2+1$$
+③ 범위 안에서 그래프
+@G
+축 $t=2$ 는 범위 안
+$$m=f(2)=1$$
+축에서 먼 $t=7$ 에서
+$$M=25+1=26$$
+$$\therefore\ M-m=25$$`,{g:[{h:"x",v:"t",col:[0],x:[-1,5],c:[[x=>2*x-1,1,4]],dash:x=>2*x-1,pt:[P(1,1),P(4,7)]},
+{h:"t",v:"y",col:[1],x:[-1,8],c:[[t=>(t-2)**2+1,1,7]],dash:t=>(t-2)**2+1,pt:[P(1,2,""),P(2,1),P(7,26)]}]});
+rw(453,r`괄호 안과 뒤의 $x^2+2x$ 를 $t$ 로 놓아요.
+① $t$의 범위
+$$t=x^2+2x=(x+1)^2-1$$
+@G
+$$t\ge-1$$
+② 괄호 안은 $x^2+2x-1=t-1$
+$$y=-2(t-1)^2+6t+k$$
+$$=-2(t^2-2t+1)+6t+k$$
+$$=-2t^2+10t-2+k$$
+$$=-2\left(t-\dfrac52\right)^2+k+\dfrac{21}{2}$$
+③ 그래프
+@G
+$t=\dfrac52$ 는 $t\ge-1$ 안
+→ 꼭짓점에서 최댓값
+$$k+\dfrac{21}{2}=10$$
+$$\therefore\ k=-\dfrac12$$`,{g:[G([-4,2.5],[[x=>x*x+2*x,-3.2,1.2]],[P(-1,-1)],{v:"t",col:[0]}),
+{h:"t",v:"y",col:[1],x:[-2.5,6.5],c:[[t=>-2*(t-2.5)**2+10,-1,5.6]],dash:t=>-2*(t-2.5)**2+10,pt:[P(2.5,10)]}]});
+rw(454,r`반복되는 $x^2-2x+3$ 을 $t$ 로 놓아요.
+① $t$의 범위 ($-1\le x\le2$)
+$$t=x^2-2x+3=(x-1)^2+2$$
+@G
+$x=1$ 에서 최소 $2$
+$x=-1$ 에서 최대 $6$
+$$2\le t\le6$$
+② $y$를 $t$에 대한 식으로
+$$y=t^2-2t-4=(t-1)^2-5$$
+③ $2\le t\le6$ 부분만 그려요.
+@G
+축 $t=1$ 은 범위 밖
+$t=2$ 에서 최솟값 $-4$
+$t=6$ 에서 최댓값 $20$
+$$\therefore\ 20+(-4)=16$$`,{g:[{h:"x",v:"t",col:[0],x:[-2,4],c:[[x=>(x-1)**2+2,-1,2]],dash:x=>(x-1)**2+2,pt:[P(-1,6),P(1,2),P(2,3,"")]},
+{h:"t",v:"y",col:[1],x:[-1.5,7],c:[[t=>(t-1)**2-5,2,6]],dash:t=>(t-1)**2-5,pt:[P(2,-4),P(6,20)]}]});
+rw(455,r`$x$끼리, $y$끼리 묶어서 완전제곱식!
+① $x$
+$$2x^2-4x=2(x^2-2x+1-1)$$
+$$=2(x-1)^2-2$$
+② $y$
+$$y^2+6y=(y+3)^2-9$$
+③ 모두 더하면
+$$2(x-1)^2+(y+3)^2-2-9+16$$
+$$=2(x-1)^2+(y+3)^2+5$$
+실수의 제곱은 $0$ 이상
+$x=1,\ y=-3$ 일 때 최소
+$$\therefore\ 5$$`);
+rw(456,r`$x$끼리, $y$끼리 묶어요.
+$$-(x^2-10x)-y^2-10$$
+$$=-(x^2-10x+25-25)-y^2-10$$
+$$=-(x-5)^2-y^2+15$$
+$-$(실수)$^2$ 은 $0$ 이하
+→ 제곱이 모두 $0$ 일 때 최대
+$$x-5=0,\quad y=0$$
+$$\alpha=5,\ \beta=0,\ \gamma=15$$
+$$\therefore\ \alpha+\beta+\gamma=20$$`);
+rw(457,r`$y=-x^2+8x=-x(x-8)$
+→ $x$축과 $0$ 과 $8$ 에서 만나고 축은 $x=4$
+직사각형은 축에 대칭이므로
+$$A(4-t,\,0),\ B(4+t,\,0)\quad(0<t<4)$$
+@G
+① 가로, 세로
+$$\overline{AB}=(4+t)-(4-t)=2t$$
+$\overline{BC}$ 는 $x=4+t$ 일 때의 $y$좌표
+$$\overline{BC}=-(4+t)(4+t-8)$$
+$$=(4+t)(4-t)=16-t^2$$
+② 둘레
+$$2(2t+16-t^2)$$
+$$=-2t^2+4t+32$$
+$$=-2(t-1)^2+34$$
+@G
+③ $t=1$ 은 $0<t<4$ 안
+$$\therefore\ (\text{둘레의 최댓값})=34$$`,{g:[Q[457].g,{h:"t",v:"l",col:[1],x:[-.8,5],c:[[t=>-2*(t-1)**2+34,0,4]],pt:[P(1,34)]}]});
+rw(458,r`$y=-x^2+3$ 은 $y$축에 대칭
+$C$의 $x$좌표를 $t$ 라 하면
+$$C(t,\,3-t^2)\quad(0<t<\sqrt3)$$
+@G
+① 가로, 세로
+$D$의 $x$좌표는 $-t$ 이므로
+$$\overline{CD}=2t,\quad\overline{BC}=3-t^2$$
+② 둘레
+$$2(2t+3-t^2)$$
+$$=-2t^2+4t+6$$
+$$=-2(t-1)^2+8$$
+@G
+③ $t=1$ 은 $0<t<\sqrt3$ 안
+$$\therefore\ (\text{둘레의 최댓값})=8$$`,{g:[Q[458].g,{h:"t",v:"l",col:[1],x:[-.6,2.6],c:[[t=>-2*(t-1)**2+8,0,Math.sqrt(3)]],pt:[P(1,8)]}]});
+rw(459,r`직각삼각형 $ABC$ 를 그림처럼 놓아요.
+$\overline{AB}=10,\ \overline{BC}=20$
+① $\overline{AE}=t$ 라 하면
+$\triangle AED$ ∽ $\triangle ABC$ 이므로
+$$\overline{AE}:\overline{ED}=10:20=1:2$$
+$$\overline{ED}=2t,\quad\overline{EB}=10-t$$
+@F
+② 넓이 $S$
+$$S=\overline{ED}\times\overline{EB}=2t(10-t)$$
+$$(0<t<10)$$
+③ 완전제곱식
+$$S=-2t^2+20t$$
+$$=-2(t-5)^2+50$$
+@G
+$t=5$ 일 때
+$$\therefore\ (\text{최댓값})=50$$`,{g:{h:"t",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
+rw(460,r`① $\overline{FC}=t$ 라 하면
+$\triangle DFC$ ∽ $\triangle ABC$ 이므로
+$$\overline{DF}:\overline{FC}=20:10=2:1$$
+$$\overline{DF}=2t,\quad\overline{BF}=10-t$$
+@F
+② 넓이 $S$
+$$S=\overline{BF}\times\overline{DF}=2t(10-t)$$
+$$(0<t<10)$$
+③ 완전제곱식
+$$S=-2(t-5)^2+50$$
+@G
+$t=5$ 일 때 넓이가 최대
+이때 직사각형의 두 변
+$$\overline{BF}=5,\quad\overline{DF}=10$$
+④
+$$\therefore\ (\text{둘레})=2(5+10)=30$$`,{g:{h:"t",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
+Q[459].f.pad=58;
+}
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const CODES={"5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
+let T0=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;
+g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><input id="gp" maxlength="6" placeholder="접속코드" autocomplete="off" autocapitalize="characters"><p id="ge" hidden>코드가 맞지 않아요. 다시 확인해 주세요.</p><button id="go" disabled>시작하기</button>';
+$("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
+$("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
+$("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_k",JSON.stringify(me))}catch(e){}start()}}
+function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min((325-(g.pad||35))/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[(g.pad||35)+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+(?![ㄱ-ㅎ](?!\.))/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
+/* '이므로·이면' 문장이 한 줄에 안 들어가면 결론을 다음 줄로 */
+function so(d){const W=d.clientWidth-20,stop=n=>!n||n.nodeName==="BR"||(n.nodeType===1&&(n.matches(".katex-display,.gw,svg,div,.mid")));
+for(const t of [...d.childNodes]){if(t.nodeType!==3)continue;const m=/(므로|이면|하면) +/.exec(t.data);if(!m)continue;
+let a=t,b=t;while(!stop(a.previousSibling))a=a.previousSibling;while(!stop(b.nextSibling))b=b.nextSibling;
+const seg=[];for(let n=a;;n=n.nextSibling){seg.push(n);if(n===b)break}
+const w=document.createElement("span");w.style.whiteSpace="nowrap";a.before(w);w.append(...seg);const over=w.getBoundingClientRect().width>W;w.replaceWith(...seg);
+if(over){const rest=t.splitText(m.index+m[0].length);t.data=t.data.trimEnd();rest.before(document.createElement("br"))}}}
+/* 조립제법 표: 가로줄은 세로줄 오른쪽에만, 나머지는 ㄴ자로 */
+function syn(src){let line=false,len=0;const rows=src.split("\\\\").map(r=>{const under=/\\hline/.test(r),c=r.replace(/\\hline/g,"").split("&").map(v=>v.trim());return{c,under}});
+const n=Math.max(...rows.map(r=>r.c.length));let h="";
+rows.forEach((r,i)=>{const res=r.under,next=rows[i+1]&&rows[i+1].under,c=r.c.slice();while(c.length<n)c.push("");
+let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
+if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
+h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
+return'<div class="syn"><table>'+h+"</table></div>"}
+/* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
+function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
+const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
+if(extra)extra.split(";").forEach(end);
+const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
+const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const pts=[-Infinity,...vals,Infinity];let o="";
+for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
+o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
+let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b);let d=r.a===-Infinity?`M${x1} ${h}`:`M${x1} ${Y}V${h}`;d+=`H${x2}`;if(r.b!==Infinity)d+=`V${Y}`;o+=`<path d="${d}" stroke="${C[i%3]}" stroke-width="2" fill="none"/>`;
+[[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
+const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
+vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
+d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
+// 영상 풀이: 번호:[시작초,끝초,유튜브ID] (K반 전용)
+const V={"개념":[1054,2131,"zwkzHhkxtdE"],411:[4,183,"zwkzHhkxtdE"],416:[186,298,"zwkzHhkxtdE"],427:[301,544,"zwkzHhkxtdE"],430:[547,955,"zwkzHhkxtdE"],432:[958,1054,"zwkzHhkxtdE"],433:[2134,2239,"zwkzHhkxtdE"],438:[2242,2451,"zwkzHhkxtdE"],445:[2454,2733,"zwkzHhkxtdE"],447:[2736,0,"zwkzHhkxtdE"],451:[3,574,"UQ2Bq2FcEHw"],454:[577,1194,"UQ2Bq2FcEHw"],457:[1197,2069,"UQ2Bq2FcEHw"],459:[2072,0,"UQ2Bq2FcEHw"]};
+function video(n,box,label){const v=V[n];if(!v)return;const id=v[2];const d=document.createElement("div");d.className="s vd";d.style.setProperty("--k","#d0342c");d.innerHTML="<b>🎬 "+(label||"영상 풀이")+"</b><button>▶ 영상 보기</button><a target='_blank' rel='noopener' href='https://youtu.be/"+id+"?t="+v[0]+"'>영상이 안 나오면 유튜브에서 보기</a>";const b=d.querySelector("button");b.onclick=()=>{log("영상_"+Math.round((Date.now()-T0)/1000)+"초",n);const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&playsinline=1&rel=0&start="+v[0]+(v[1]?"&end="+v[1]:"");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(label||n+"번 영상 풀이");b.replaceWith(f)};(box||$("out")).append(d);return d}
+video("개념",$("cv"),"최대·최소 개념 설명");
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=Date.now();log("문제열기",n);
+let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSibling,vd)};
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_k")||"null")}catch(e){me=null}me&&me.n&&ROSTER[me.c]?start():gate()});
+</script></body></html>
