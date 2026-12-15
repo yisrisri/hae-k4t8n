@@ -2616,7 +2616,7 @@ g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자
 $("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
 $("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
 $("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_k",JSON.stringify(me))}catch(e){}start()}}
-function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function start(){T0=T1=Date.now();$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
 function graph(g){
 let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
 if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
