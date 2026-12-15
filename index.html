@@ -1195,7 +1195,7 @@ s:r`$$-\dfrac a2=2\ \Rightarrow\ a=-4$$
 축에서 더 먼 $x=-1$ 에서 최대
 $$f(-1)=5+b=9\ \Rightarrow\ b=4$$
 $$\therefore\ a+b=0$$`,
-g:{h:"x",v:"y",x:[-2,5],c:[[x=>(x-2)**2,-1,3]],dash:x=>(x-2)**2,pt:[[-1,9,"(-1,\\,9)"],[3,1,""]]},
+g:{h:"x",v:"y",x:[-2,5],c:[[x=>(x-2)**2,-1,3]],dash:x=>(x-2)**2,noax:1,vl:[[-1,"x=-1"],[2,"x=2",1],[3,"x=3"]],pt:[[-1,9,"(-1,\\,9)"],[3,1,""]]},
 k:r`아래로 볼록 → 축에서 먼 곳이 최대`,a:r`③ $0$`},
 448:{h:r`표준형으로 바꾸면 최댓값이 보여요.`,
 p:r`$y=-2x^2+12x+k-3$ 의 최댓값 $3$`,
@@ -1292,19 +1292,19 @@ s:r`$$-(x-5)^2-y^2+15$$
 $$\alpha=5,\ \beta=0,\ \gamma=15$$
 $$\therefore\ \alpha+\beta+\gamma=20$$`,
 k:r`$-$(실수)$^2\le0$`,a:r`⑤ $20$`},
-457:{h:r`축 $x=4$ 에 대칭이에요. $A(4-t,\,0)$ 으로 놓아요.`,
+457:{h:r`축 $x=4$ 에 대칭이에요. 점 $D$의 $x$좌표를 $a$로 놓아요.`,
 p:r`직사각형 $ABCD$
 $A,B$는 $x$축 위, $C,D$는 $y=-x^2+8x$ 위
 구하는 것: 둘레의 최댓값`,
-d:r`① 가로·세로를 $t$로 ② 둘레 ③ 완전제곱식`,
+d:r`① 가로·세로를 $a$로 ② 둘레 ③ 완전제곱식`,
 s:r`$A(4-t,\,0),\ B(4+t,\,0)\ (0<t<4)$
 @G
 $$\overline{AB}=2t,\quad\overline{BC}=16-t^2$$
 $$(\text{둘레})=2(2t+16-t^2)$$
 $$=-2(t-1)^2+34$$
 $$\therefore\ 34$$`,
-g:{h:"x",v:"y",x:[-1,9],c:[[x=>-x*x+8*x,-.3,8.3],[x=>12,2,6]],xl:[[2,"4-t",12],[6,"4+t",12]],pt:[[2,12,"\\mathrm{D}"],[6,12,"\\mathrm{C}"]]},
-k:r`대칭축에서 양쪽으로 $t$만큼`,a:r`$34$`},
+g:{h:"x",v:"y",x:[-1,9],c:[[x=>-x*x+8*x,-.3,8.3],[x=>12,2,6]],xl:[[2,"a",12],[6,"8-a",12]],pt:[[2,12,"\\mathrm{D}"],[6,12,"\\mathrm{C}"]]},
+k:r`점 $D$의 $x$좌표를 $a$로`,a:r`$34$`},
 458:{h:r`점 $C$의 $x$좌표를 $t$로 놓아요.`,
 p:r`직사각형 $ABCD$
 $C,D$는 $y=-x^2+3$ 위, $C$는 제$1$사분면
@@ -1321,7 +1321,7 @@ k:r`대칭인 도형 → 반쪽을 $t$로`,a:r`② $8$`},
 459:{h:r`작은 직각삼각형이 큰 삼각형과 닮음(∽)이에요.`,
 p:r`밑변 $20$, 높이 $10$ 인 직각삼각형 안의 직사각형
 구하는 것: 넓이의 최댓값`,
-d:r`① 가로·세로를 $t$로 (닮음) ② 넓이 ③ 완전제곱식`,
+d:r`① 가로·세로를 $a$로 (닮음) ② 넓이 ③ 완전제곱식`,
 s:r`꼭짓점을 그림처럼 놓아요.
 $\overline{AE}=t$ 라 하면
 $\triangle AED$ ∽ $\triangle ABC$ 이므로
@@ -1331,22 +1331,22 @@ $$S=2t(10-t)\quad(0<t<10)$$
 $$=-2(t-5)^2+50$$
 $$\therefore\ 50$$`,
 f:{pts:{A:[0,10],B:[0,0],C:[20,0],D:[10,5],E:[0,5],F:[10,0]},lines:["AB","BC","CA","ED","DF"],fill:"EBFD",right:["ABC","DEB","DFC"],len:[["A","E","t"],["E","B","10-t"],["E","D","2t"]]},
-k:r`가로·세로를 분수 없이 $t$로`,a:r`③ $50\,\mathrm{m}^2$`},
-460:{h:r`$\triangle DFC$ ∽ $\triangle ABC$ (닮음)을 이용해요.`,
+k:r`가로·세로를 분수 없이 $a$로`,a:r`③ $50\,\mathrm{m}^2$`},
+460:{h:r`$\triangle AED$ ∽ $\triangle ABC$ (닮음)을 이용해요.`,
 p:r`$\overline{AB}=20$, $\overline{BC}=10$
 직사각형 $DEBF$ 의 넓이가 최대
 구하는 것: 둘레`,
-d:r`① 가로·세로를 $t$로 (닮음) ② 넓이 최대 ③ 둘레`,
+d:r`① 가로·세로를 $a$로 (닮음) ② 넓이 최대 ③ 둘레`,
 s:r`$\overline{FC}=t$ 라 하면
-$\triangle DFC$ ∽ $\triangle ABC$ 이므로
+$\triangle AED$ ∽ $\triangle ABC$ 이므로
 $$\overline{DF}=2t,\quad\overline{BF}=10-t$$
 @F
 $$S=2t(10-t)\quad(0<t<10)$$
 $$=-2(t-5)^2+50$$
 $t=5$ 일 때 가로 $5$, 세로 $10$
 $$\therefore\ (\text{둘레})=30$$`,
-f:{pts:{A:[0,20],B:[0,0],C:[10,0],D:[5,10],E:[0,10],F:[5,0]},lines:["AB","BC","CA","ED","DF"],fill:"EBFD",right:["ABC","DEB","DFC"],len:[["F","C","t"],["D","F","2t"],["B","F","10-t"]]},
-k:r`가로·세로를 분수 없이 $t$로`,a:r`$30$`},
+f:{pts:{A:[0,20],B:[0,0],C:[10,0],D:[5,10],E:[0,10],F:[5,0]},lines:["AB","BC","CA","ED","DF"],fill:"EBFD",right:["ABC","DEB","DFC"],len:[["E","D","a"],["A","E","2a"],["E","B","20-2a"]]},
+k:r`가로·세로를 분수 없이 $a$로`,a:r`$30$`},
 };
 {
 // K반 상세 풀이 덮어쓰기용 도우미
@@ -2539,26 +2539,26 @@ $$\alpha=5,\ \beta=0,\ \gamma=15$$
 $$\therefore\ \alpha+\beta+\gamma=20$$`);
 rw(457,r`$y=-x^2+8x=-x(x-8)$
 → $x$축과 $0$ 과 $8$ 에서 만나고 축은 $x=4$
+점 $D$의 $x$좌표를 $a$ 라 하면
 직사각형은 축에 대칭이므로
-$$A(4-t,\,0),\ B(4+t,\,0)\quad(0<t<4)$$
+$$A(a,\,0),\ B(8-a,\,0)\quad(0<a<4)$$
 @G
-① 가로, 세로
-$$\overline{AB}=(4+t)-(4-t)=2t$$
-$\overline{BC}$ 는 $x=4+t$ 일 때의 $y$좌표
-$$\overline{BC}=-(4+t)(4+t-8)$$
-$$=(4+t)(4-t)=16-t^2$$
+① 가로와 세로
+$$\overline{AB}=(8-a)-a=8-2a$$
+$\overline{AD}$ 는 점 $D$의 $y$좌표
+$$\overline{AD}=-a^2+8a$$
 ② 둘레
-$$2(2t+16-t^2)$$
-$$=-2t^2+4t+32$$
-$$=-2(t-1)^2+34$$
+$$2(8-2a-a^2+8a)$$
+$$=-2a^2+12a+16$$
+$$=-2(a-3)^2+34$$
 @G
-③ $t=1$ 은 $0<t<4$ 안
-$$\therefore\ (\text{둘레의 최댓값})=34$$`,{g:[Q[457].g,{h:"t",v:"l",col:[1],x:[-.8,5],c:[[t=>-2*(t-1)**2+34,0,4]],pt:[P(1,34)]}]});
+③ $a=3$ 은 $0<a<4$ 안
+$$\therefore\ (\text{둘레의 최댓값})=34$$`,{g:[Q[457].g,{h:"a",v:"l",col:[1],x:[-.8,5],c:[[a=>-2*(a-3)**2+34,0,4]],pt:[P(3,34)]}]});
 rw(458,r`$y=-x^2+3$ 은 $y$축에 대칭
 $C$의 $x$좌표를 $t$ 라 하면
 $$C(t,\,3-t^2)\quad(0<t<\sqrt3)$$
 @G
-① 가로, 세로
+① 가로와 세로
 $D$의 $x$좌표는 $-t$ 이므로
 $$\overline{CD}=2t,\quad\overline{BC}=3-t^2$$
 ② 둘레
@@ -2570,39 +2570,40 @@ $$=-2(t-1)^2+8$$
 $$\therefore\ (\text{둘레의 최댓값})=8$$`,{g:[Q[458].g,{h:"t",v:"l",col:[1],x:[-.6,2.6],c:[[t=>-2*(t-1)**2+8,0,Math.sqrt(3)]],pt:[P(1,8)]}]});
 rw(459,r`직각삼각형 $ABC$ 를 그림처럼 놓아요.
 $\overline{AB}=10,\ \overline{BC}=20$
-① $\overline{EB}=t$ 라 하면
-$$\overline{AE}=10-t$$
+① $\overline{EB}=a$ 라 하면
+$$\overline{AE}=10-a$$
 $\triangle AED$ ∽ $\triangle ABC$ 이므로
 $$\overline{AE}:\overline{ED}=10:20=1:2$$
-$$\overline{ED}=2(10-t)=20-2t$$
+$$\overline{ED}=2(10-a)=20-2a$$
 @F
 ② 넓이 $S$
-$$S=\overline{ED}\times\overline{EB}=(20-2t)t$$
-$$(0<t<10)$$
+$$S=\overline{ED}\times\overline{EB}=(20-2a)a$$
+$$(0<a<10)$$
 ③ 완전제곱식
-$$S=-2t^2+20t$$
-$$=-2(t-5)^2+50$$
+$$S=-2a^2+20a$$
+$$=-2(a-5)^2+50$$
 @G
-$t=5$ 일 때
-$$\therefore\ (\text{최댓값})=50$$`,{g:{h:"t",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
-Q[459].f.len=[["A","E","10-t"],["E","B","t"],["E","D","20-2t"]];
-rw(460,r`① $\overline{FC}=t$ 라 하면
-$\triangle DFC$ ∽ $\triangle ABC$ 이므로
-$$\overline{DF}:\overline{FC}=20:10=2:1$$
-$$\overline{DF}=2t,\quad\overline{BF}=10-t$$
+$a=5$ 일 때
+$$\therefore\ (\text{최댓값})=50$$`,{g:{h:"a",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
+Q[459].f.len=[["A","E","10-a"],["E","B","a"],["E","D","20-2a"]];
+rw(460,r`① $\overline{ED}=a$ 라 하면
+$\triangle AED$ ∽ $\triangle ABC$ 이므로
+$$\overline{AE}:\overline{ED}=20:10=2:1$$
+$$\overline{AE}=2a,\quad\overline{EB}=20-2a$$
 @F
 ② 넓이 $S$
-$$S=\overline{BF}\times\overline{DF}=2t(10-t)$$
-$$(0<t<10)$$
+$$S=\overline{ED}\times\overline{EB}=a(20-2a)$$
+$$(0<a<10)$$
 ③ 완전제곱식
-$$S=-2(t-5)^2+50$$
+$$S=-2a^2+20a$$
+$$=-2(a-5)^2+50$$
 @G
-$t=5$ 일 때 넓이가 최대
+$a=5$ 일 때 넓이가 최대
 이때 직사각형의 두 변
-$$\overline{BF}=5,\quad\overline{DF}=10$$
+$$\overline{ED}=5,\quad\overline{EB}=10$$
 ④
-$$\therefore\ (\text{둘레})=2(5+10)=30$$`,{g:{h:"t",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
-Q[459].f.pad=58;
+$$\therefore\ (\text{둘레})=2(5+10)=30$$`,{g:{h:"a",v:"S",x:[-1.5,12],c:[[t=>-2*(t-5)**2+50,0,10]],pt:[P(5,50)]}});
+Q[459].f.pad=Q[460].f.pad=58;
 }
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
 const CODES={"72d9f5b63995eb4df8bf88dd8c12f47289600b3c35513638e8dd20d731ae6888":"테스트","e49fb40e31c5e57e52ecd9c0c8a2ca4adf4edad4eadaca83cf8947fa1cb1eb63":"테스트","8a887ef6569ea64d6c47be254d04c354b814982f950bb571b9e2b8ecbcabe7b7":"테스트","5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
@@ -2619,15 +2620,15 @@ $("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
 $("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_k",JSON.stringify(me))}catch(e){}start()}}
 function start(){T0=T1=Date.now();$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
 function graph(g){
-let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+let ys=g.noax?[]:[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
 if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
 const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
 const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
-let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
-const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프">`;if(!g.noax)o+=`<path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;if(!g.noax){ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}")}for(const [x,t,main] of (g.vl||[])){o+=`<path d="M${X(x)} 6V230" stroke="${main?"#d0342c":"var(--sub)"}" stroke-dasharray="${main?"8 4":"4 3"}" fill="none"/>`;ax(X(x),241,t)}if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
 f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
 for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
-g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`${g.noax?"":`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/>`}<circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
 return `<div class="gw">${o}</svg>${L}</div>`}
 function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min((325-(g.pad||35))/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
 const M={};for(const k in g.pts)M[k]=[(g.pad||35)+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
@@ -2704,7 +2705,7 @@ function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
 // 영상 풀이: 번호:[시작초,끝초,유튜브ID] (K반 전용)
-const V={"개념_일반형":[4,503,"AsMsVs1eD3Y"],"개념_일차그래프":[503,1038,"AsMsVs1eD3Y"],"개념_x축":[1038,0,"AsMsVs1eD3Y"],"개념_직선":[31,342,"pC95zqA9U6I"],"개념_두함수":[342,779,"pC95zqA9U6I"],401:[779,869,"pC95zqA9U6I"],402:[779,869,"pC95zqA9U6I"],409:[1813,2395,"pC95zqA9U6I"],417:[2395,0,"pC95zqA9U6I"],420:[2395,0,"pC95zqA9U6I"],422:[2395,0,"pC95zqA9U6I"],"개념":[1054,2131,"zwkzHhkxtdE"],411:[4,183,"zwkzHhkxtdE"],416:[193,298,"zwkzHhkxtdE"],427:[306,544,"zwkzHhkxtdE"],430:[552,955,"zwkzHhkxtdE"],432:[963,1054,"zwkzHhkxtdE"],433:[2155,2239,"zwkzHhkxtdE"],438:[2247,2451,"zwkzHhkxtdE"],445:[2530,2733,"zwkzHhkxtdE"],447:[2910,0,"zwkzHhkxtdE"],451:[5,574,"UQ2Bq2FcEHw"],454:[810,1194,"UQ2Bq2FcEHw"],457:[1202,2069,"UQ2Bq2FcEHw"],459:[2077,0,"UQ2Bq2FcEHw"],"개념_절댓값":[5,719,"U6yulBqhFL0"],344:[722,894,"U6yulBqhFL0"],"개념_이차방정식":[897,1381,"U6yulBqhFL0"],"개념_근과계수":[1384,1717,"U6yulBqhFL0"],"개념_켤레근":[1740,2306,"U6yulBqhFL0"],386:[2333,2440,"U6yulBqhFL0"],382:[2443,2877,"U6yulBqhFL0"],"개념_역수근":[2880,3043,"U6yulBqhFL0"],361:[3046,0,"U6yulBqhFL0"],342:[403,556,"e028LPEL3TY"],383:[810,948,"e028LPEL3TY"],388:[965,0,"e028LPEL3TY"],356:[615,719,"e028LPEL3TY"]};
+const V={"개념_일반형":[4,503,"AsMsVs1eD3Y"],"개념_일차그래프":[503,1038,"AsMsVs1eD3Y"],"개념_x축":[1038,0,"AsMsVs1eD3Y"],"개념_직선":[31,342,"pC95zqA9U6I"],"개념_두함수":[342,779,"pC95zqA9U6I"],401:[779,869,"pC95zqA9U6I"],402:[779,869,"pC95zqA9U6I"],409:[1813,2395,"pC95zqA9U6I"],417:[2395,0,"pC95zqA9U6I"],420:[2395,0,"pC95zqA9U6I"],422:[2395,0,"pC95zqA9U6I"],"개념":[1054,2131,"zwkzHhkxtdE"],411:[4,183,"zwkzHhkxtdE"],416:[193,298,"zwkzHhkxtdE"],427:[306,544,"zwkzHhkxtdE"],430:[552,955,"zwkzHhkxtdE"],432:[963,1054,"zwkzHhkxtdE"],433:[2155,2239,"zwkzHhkxtdE"],438:[2247,2451,"zwkzHhkxtdE"],445:[2530,2733,"zwkzHhkxtdE"],447:[2910,0,"zwkzHhkxtdE"],451:[5,574,"UQ2Bq2FcEHw"],454:[810,1194,"UQ2Bq2FcEHw"],457:[1280,2069,"UQ2Bq2FcEHw"],459:[2264,0,"UQ2Bq2FcEHw"],"개념_절댓값":[5,719,"U6yulBqhFL0"],344:[722,894,"U6yulBqhFL0"],"개념_이차방정식":[897,1381,"U6yulBqhFL0"],"개념_근과계수":[1384,1717,"U6yulBqhFL0"],"개념_켤레근":[1740,2306,"U6yulBqhFL0"],386:[2333,2440,"U6yulBqhFL0"],382:[2443,2877,"U6yulBqhFL0"],"개념_역수근":[2880,3043,"U6yulBqhFL0"],361:[3046,0,"U6yulBqhFL0"],342:[403,556,"e028LPEL3TY"],383:[810,948,"e028LPEL3TY"],388:[965,0,"e028LPEL3TY"],356:[615,719,"e028LPEL3TY"]};
 function video(n,box,label){const v=V[n];if(!v)return;const id=v[2];const d=document.createElement("div");d.className="s vd";d.style.setProperty("--k","#d0342c");d.innerHTML="<b>🎬 "+(label||"영상 풀이")+"</b><button>▶ 영상 보기</button><a target='_blank' rel='noopener' href='https://youtu.be/"+id+"?t="+v[0]+"'>영상이 안 나오면 유튜브에서 보기</a>";const b=d.querySelector("button");b.onclick=()=>{log("영상_"+sec(),n);const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&playsinline=1&rel=0&start="+v[0]+(v[1]?"&end="+v[1]:"");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(label||n+"번 영상 풀이");b.replaceWith(f);const c=document.createElement("button");c.className="fold";c.textContent="접기 ▲";c.onclick=()=>{f.replaceWith(b);c.remove()};d.append(c)};(box||$("out")).append(d);return d}
 {const d=document.createElement("details");d.className="cvd";d.innerHTML="<summary>🎬 개념 설명 영상 (11개)</summary>";$("cv").append(d);for(const [k,l] of [["개념_절댓값","절댓값 개념 설명 (114쪽)"],["개념_이차방정식","이차방정식 기본 개념·근의 공식·판별식"],["개념_근과계수","근과 계수의 관계 (123쪽)"],["개념_켤레근","미정계수 조건·켤레근 (124쪽)"],["개념_역수근","역수근 성질 (124쪽 팁)"],["개념_일반형","이차함수 일반형·표준형·대칭축, a·b·c 부호"],["개념_일차그래프","일차함수·방정식·부등식의 그래프 관계"],["개념_x축","이차방정식과 이차함수 (x축과의 교점)"],["개념_직선","이차함수와 직선의 위치 관계"],["개념_두함수","두 이차함수의 위치 관계"],["개념","최대·최소 개념 설명"]])video(k,d,l)}
 let cur=null;
