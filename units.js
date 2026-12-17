@@ -4,6 +4,7 @@ const UNITS=[
 ["hae-k4t8n","이차방정식<br>이차함수"],
 ["hae-k7p2w","여러가지<br>방정식"],
 ["hae-k9d5s","여러가지<br>부등식"],
+["hae-k6m3v","경우의 수<br>순열·조합"],
 ];
 const nav=document.getElementById("unit");if(!nav)return;
 const here=location.pathname.split("/")[1];
